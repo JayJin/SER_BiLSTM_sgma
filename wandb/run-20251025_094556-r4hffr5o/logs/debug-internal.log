@@ -1,0 +1,14 @@
+{"time":"2025-10-25T09:45:56.729868346Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T09:45:56.933840163Z","level":"INFO","msg":"stream: created new stream","id":"r4hffr5o"}
+{"time":"2025-10-25T09:45:56.933931253Z","level":"INFO","msg":"handler: started","stream_id":"r4hffr5o"}
+{"time":"2025-10-25T09:45:56.934182464Z","level":"INFO","msg":"stream: started","id":"r4hffr5o"}
+{"time":"2025-10-25T09:45:56.934203144Z","level":"INFO","msg":"sender: started","stream_id":"r4hffr5o"}
+{"time":"2025-10-25T09:45:56.934207594Z","level":"INFO","msg":"writer: started","stream_id":"r4hffr5o"}
+{"time":"2025-10-25T09:45:57.163614625Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T09:45:57.293489544Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":15}
+{"time":"2025-10-25T10:06:36.818776526Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":1.377964773},{"desc":"uploading artifact run-r4hffr5o-test_confusion_matrix_table","runtime_seconds":0.778849785}],"total_operations":2}}
+{"time":"2025-10-25T10:06:37.226458259Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T10:06:37.428787992Z","level":"INFO","msg":"stream: closing","id":"r4hffr5o"}
+{"time":"2025-10-25T10:06:37.428808432Z","level":"INFO","msg":"handler: closed","stream_id":"r4hffr5o"}
+{"time":"2025-10-25T10:06:37.428926922Z","level":"INFO","msg":"sender: closed","stream_id":"r4hffr5o"}
+{"time":"2025-10-25T10:06:37.428936782Z","level":"INFO","msg":"stream: closed","id":"r4hffr5o"}

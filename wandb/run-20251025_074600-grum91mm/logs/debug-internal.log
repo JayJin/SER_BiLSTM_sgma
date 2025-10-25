@@ -1,0 +1,14 @@
+{"time":"2025-10-25T07:46:01.067670632Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T07:46:01.276383936Z","level":"INFO","msg":"stream: created new stream","id":"grum91mm"}
+{"time":"2025-10-25T07:46:01.276475276Z","level":"INFO","msg":"handler: started","stream_id":"grum91mm"}
+{"time":"2025-10-25T07:46:01.276588276Z","level":"INFO","msg":"stream: started","id":"grum91mm"}
+{"time":"2025-10-25T07:46:01.276620366Z","level":"INFO","msg":"writer: started","stream_id":"grum91mm"}
+{"time":"2025-10-25T07:46:01.276623376Z","level":"INFO","msg":"sender: started","stream_id":"grum91mm"}
+{"time":"2025-10-25T07:46:01.647047932Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T07:46:01.764130869Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T08:05:35.775308518Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.914157041},{"desc":"uploading artifact run-grum91mm-test_confusion_matrix_table","runtime_seconds":0.500263587,"subtasks":[{"desc":"test_confusion_matrix_table.table.json","runtime_seconds":0.185480681,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/test_confusion_matrix_table_57_8c37fe6df0cf25dc6e72.table.json","runtime_seconds":0.103477258,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T08:05:36.38170433Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T08:05:36.518676746Z","level":"INFO","msg":"stream: closing","id":"grum91mm"}
+{"time":"2025-10-25T08:05:36.518692196Z","level":"INFO","msg":"handler: closed","stream_id":"grum91mm"}
+{"time":"2025-10-25T08:05:36.518763476Z","level":"INFO","msg":"sender: closed","stream_id":"grum91mm"}
+{"time":"2025-10-25T08:05:36.518780446Z","level":"INFO","msg":"stream: closed","id":"grum91mm"}

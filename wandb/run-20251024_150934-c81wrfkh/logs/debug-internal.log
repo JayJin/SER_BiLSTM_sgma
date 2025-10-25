@@ -1,0 +1,14 @@
+{"time":"2025-10-24T15:09:34.303537388Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T15:09:34.515186297Z","level":"INFO","msg":"stream: created new stream","id":"c81wrfkh"}
+{"time":"2025-10-24T15:09:34.515243697Z","level":"INFO","msg":"handler: started","stream_id":"c81wrfkh"}
+{"time":"2025-10-24T15:09:34.515368507Z","level":"INFO","msg":"stream: started","id":"c81wrfkh"}
+{"time":"2025-10-24T15:09:34.515381617Z","level":"INFO","msg":"writer: started","stream_id":"c81wrfkh"}
+{"time":"2025-10-24T15:09:34.515398867Z","level":"INFO","msg":"sender: started","stream_id":"c81wrfkh"}
+{"time":"2025-10-24T15:09:34.846715341Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T15:09:34.852593667Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T15:12:27.154862638Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":1.950822954},{"desc":"uploading artifact run-c81wrfkh-confusion_matrix_table","runtime_seconds":1.5527152910000002}],"total_operations":2}}
+{"time":"2025-10-24T15:12:42.317868319Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T15:12:42.448402934Z","level":"INFO","msg":"stream: closing","id":"c81wrfkh"}
+{"time":"2025-10-24T15:12:42.448418094Z","level":"INFO","msg":"handler: closed","stream_id":"c81wrfkh"}
+{"time":"2025-10-24T15:12:42.448521774Z","level":"INFO","msg":"sender: closed","stream_id":"c81wrfkh"}
+{"time":"2025-10-24T15:12:42.448532894Z","level":"INFO","msg":"stream: closed","id":"c81wrfkh"}

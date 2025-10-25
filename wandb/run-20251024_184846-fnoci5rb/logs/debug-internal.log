@@ -1,0 +1,14 @@
+{"time":"2025-10-24T18:48:47.097903341Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:48:47.316104139Z","level":"INFO","msg":"stream: created new stream","id":"fnoci5rb"}
+{"time":"2025-10-24T18:48:47.31623306Z","level":"INFO","msg":"handler: started","stream_id":"fnoci5rb"}
+{"time":"2025-10-24T18:48:47.31635892Z","level":"INFO","msg":"stream: started","id":"fnoci5rb"}
+{"time":"2025-10-24T18:48:47.31640092Z","level":"INFO","msg":"writer: started","stream_id":"fnoci5rb"}
+{"time":"2025-10-24T18:48:47.3164148Z","level":"INFO","msg":"sender: started","stream_id":"fnoci5rb"}
+{"time":"2025-10-24T18:48:47.571178071Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T18:48:47.629896253Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T18:50:36.13944732Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.861275221},{"desc":"uploading artifact run-fnoci5rb-test_confusion_matrix_table","runtime_seconds":0.478133876},{"desc":"uploading media/table/test_confusion_matrix_table_79_25c767e661a61eca0b9b.table.json","runtime_seconds":0.087124823,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:50:36.674710355Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:50:36.832095076Z","level":"INFO","msg":"stream: closing","id":"fnoci5rb"}
+{"time":"2025-10-24T18:50:36.832120956Z","level":"INFO","msg":"handler: closed","stream_id":"fnoci5rb"}
+{"time":"2025-10-24T18:50:36.832249376Z","level":"INFO","msg":"sender: closed","stream_id":"fnoci5rb"}
+{"time":"2025-10-24T18:50:36.832277506Z","level":"INFO","msg":"stream: closed","id":"fnoci5rb"}

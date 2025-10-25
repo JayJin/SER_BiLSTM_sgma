@@ -1,0 +1,14 @@
+{"time":"2025-10-25T10:25:01.974540046Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T10:25:02.172601466Z","level":"INFO","msg":"stream: created new stream","id":"t4ciny5g"}
+{"time":"2025-10-25T10:25:02.172665506Z","level":"INFO","msg":"handler: started","stream_id":"t4ciny5g"}
+{"time":"2025-10-25T10:25:02.172806557Z","level":"INFO","msg":"stream: started","id":"t4ciny5g"}
+{"time":"2025-10-25T10:25:02.172850337Z","level":"INFO","msg":"sender: started","stream_id":"t4ciny5g"}
+{"time":"2025-10-25T10:25:02.172879887Z","level":"INFO","msg":"writer: started","stream_id":"t4ciny5g"}
+{"time":"2025-10-25T10:25:02.393437952Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T10:25:02.48746962Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T10:38:45.781997417Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.891900746},{"desc":"uploading artifact run-t4ciny5g-test_confusion_matrix_table","runtime_seconds":0.526140816},{"desc":"uploading media/table/test_confusion_matrix_table_52_8aa37e574f596e681c82.table.json","runtime_seconds":0.102065445,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T10:38:46.282311441Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T10:38:46.41904038Z","level":"INFO","msg":"stream: closing","id":"t4ciny5g"}
+{"time":"2025-10-25T10:38:46.419073Z","level":"INFO","msg":"handler: closed","stream_id":"t4ciny5g"}
+{"time":"2025-10-25T10:38:46.419265611Z","level":"INFO","msg":"sender: closed","stream_id":"t4ciny5g"}
+{"time":"2025-10-25T10:38:46.419298431Z","level":"INFO","msg":"stream: closed","id":"t4ciny5g"}

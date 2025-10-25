@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:24:57.996437272Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:24:58.211625714Z","level":"INFO","msg":"stream: created new stream","id":"cyxg47gn"}
+{"time":"2025-10-25T01:24:58.211683424Z","level":"INFO","msg":"handler: started","stream_id":"cyxg47gn"}
+{"time":"2025-10-25T01:24:58.211851975Z","level":"INFO","msg":"stream: started","id":"cyxg47gn"}
+{"time":"2025-10-25T01:24:58.211880325Z","level":"INFO","msg":"writer: started","stream_id":"cyxg47gn"}
+{"time":"2025-10-25T01:24:58.211918185Z","level":"INFO","msg":"sender: started","stream_id":"cyxg47gn"}
+{"time":"2025-10-25T01:24:58.499585725Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:24:58.637586747Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T01:30:36.471402068Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.886775397},{"desc":"uploading artifact run-cyxg47gn-test_confusion_matrix_table","runtime_seconds":0.487792503,"subtasks":[{"desc":"test_confusion_matrix_table.table.json","runtime_seconds":0.220385125,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/test_confusion_matrix_table_62_85c9098baff1ff4f768c.table.json","runtime_seconds":0.072924088,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:30:37.071710876Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:30:37.200480142Z","level":"INFO","msg":"stream: closing","id":"cyxg47gn"}
+{"time":"2025-10-25T01:30:37.200507952Z","level":"INFO","msg":"handler: closed","stream_id":"cyxg47gn"}
+{"time":"2025-10-25T01:30:37.200650072Z","level":"INFO","msg":"sender: closed","stream_id":"cyxg47gn"}
+{"time":"2025-10-25T01:30:37.200665142Z","level":"INFO","msg":"stream: closed","id":"cyxg47gn"}

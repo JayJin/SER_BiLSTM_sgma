@@ -1,0 +1,14 @@
+{"time":"2025-10-24T18:52:10.788460384Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:52:10.996164811Z","level":"INFO","msg":"stream: created new stream","id":"bhwdk41p"}
+{"time":"2025-10-24T18:52:10.996267251Z","level":"INFO","msg":"handler: started","stream_id":"bhwdk41p"}
+{"time":"2025-10-24T18:52:10.996429772Z","level":"INFO","msg":"stream: started","id":"bhwdk41p"}
+{"time":"2025-10-24T18:52:10.996485422Z","level":"INFO","msg":"writer: started","stream_id":"bhwdk41p"}
+{"time":"2025-10-24T18:52:10.996514402Z","level":"INFO","msg":"sender: started","stream_id":"bhwdk41p"}
+{"time":"2025-10-24T18:52:11.287442373Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T18:52:11.312765197Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T18:53:57.332365378Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.928248242},{"desc":"uploading artifact run-bhwdk41p-test_confusion_matrix_table","runtime_seconds":0.521446126},{"desc":"uploading media/table/test_confusion_matrix_table_77_0eda4ac1358b2bf092fc.table.json","runtime_seconds":0.107477976,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:53:57.900264222Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:53:58.073141665Z","level":"INFO","msg":"stream: closing","id":"bhwdk41p"}
+{"time":"2025-10-24T18:53:58.073162865Z","level":"INFO","msg":"handler: closed","stream_id":"bhwdk41p"}
+{"time":"2025-10-24T18:53:58.073270895Z","level":"INFO","msg":"sender: closed","stream_id":"bhwdk41p"}
+{"time":"2025-10-24T18:53:58.073295345Z","level":"INFO","msg":"stream: closed","id":"bhwdk41p"}

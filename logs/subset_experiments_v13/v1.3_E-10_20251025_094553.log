@@ -1,0 +1,344 @@
+wandb: Currently logged in as: jvidorca (jvidorca-sungkyunkwan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.2
+wandb: Run data is saved locally in /workspace/SER_BiLSTM_sgma/wandb/run-20251025_094556-r4hffr5o
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hybrid_explainable_ser_v1.3_E-10
+wandb: ⭐️ View project at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3
+wandb: 🚀 View run at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3/runs/r4hffr5o
+================================================================================
+EXPERIMENT: E-10
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: ['CE-KO', 1.0]
+  Language: ko
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 200
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+[AUTO MEMORY OPTIMIZATION ENABLED]
+  Reason: total_ratio=2.0 >= 2.0
+  Settings: chunked=True, chunk_size=500, num_workers=0
+
+[CHUNKED LOADING ENABLED]
+  Total data ratio: 2.0x
+  Chunk size: 500 samples
+  Num workers: 0
+  This will reduce memory usage but may slow down data loading
+
+Loading datasets...
+  Train samples: 4615
+  Val samples: 42
+  Test samples: 43
+
+[MEMORY OPTIMIZATION]
+  Dataset size: 4615 samples
+  Batch size: 32 -> 16
+  SHAP interval: 150
+
+Estimated GPU Memory Usage:
+  Model: 12 MB
+  Batch: 2 MB
+  Activations: 0 MB
+  Total: 14 MB (~0.0 GB)
+
+Creating model...
+  Model parameters: 3,369,734
+
+Starting training...
+--------------------------------------------------------------------------------
+/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:270.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[1/200]Epoch - Train loss: 0.8168 | Train f1: 0.7187 | Val loss: 1.6226 | Val f1: 0.3751 | Patience 0/50 | Best Model ★
+[2/200]Epoch - Train loss: 0.4605 | Train f1: 0.8787 | Val loss: 1.3218 | Val f1: 0.5182 | Patience 0/50 | Best Model ★
+[3/200]Epoch - Train loss: 0.3459 | Train f1: 0.9198 | Val loss: 1.7908 | Val f1: 0.4603 | Patience 1/50 | Best Model 
+[4/200]Epoch - Train loss: 0.3005 | Train f1: 0.9399 | Val loss: 1.5872 | Val f1: 0.5397 | Patience 2/50 | Best Model 
+[5/200]Epoch - Train loss: 0.2610 | Train f1: 0.9553 | Val loss: 1.2628 | Val f1: 0.6849 | Patience 0/50 | Best Model ★
+[6/200]Epoch - Train loss: 0.2378 | Train f1: 0.9640 | Val loss: 1.6593 | Val f1: 0.6509 | Patience 1/50 | Best Model 
+[7/200]Epoch - Train loss: 0.2222 | Train f1: 0.9716 | Val loss: 1.5332 | Val f1: 0.6448 | Patience 2/50 | Best Model 
+[8/200]Epoch - Train loss: 0.2278 | Train f1: 0.9699 | Val loss: 1.1754 | Val f1: 0.6642 | Patience 0/50 | Best Model ★
+[9/200]Epoch - Train loss: 0.1886 | Train f1: 0.9786 | Val loss: 1.6309 | Val f1: 0.6026 | Patience 1/50 | Best Model 
+[10/200]Epoch - Train loss: 0.1717 | Train f1: 0.9864 | Val loss: 1.3164 | Val f1: 0.6556 | Patience 2/50 | Best Model 
+[11/200]Epoch - Train loss: 0.1781 | Train f1: 0.9837 | Val loss: 1.9862 | Val f1: 0.7150 | Patience 3/50 | Best Model 
+[12/200]Epoch - Train loss: 0.1869 | Train f1: 0.9798 | Val loss: 2.2736 | Val f1: 0.5512 | Patience 4/50 | Best Model 
+[13/200]Epoch - Train loss: 0.1702 | Train f1: 0.9857 | Val loss: 1.4664 | Val f1: 0.6706 | Patience 5/50 | Best Model 
+[14/200]Epoch - Train loss: 0.1761 | Train f1: 0.9857 | Val loss: 1.9893 | Val f1: 0.6507 | Patience 6/50 | Best Model 
+[15/200]Epoch - Train loss: 0.1951 | Train f1: 0.9777 | Val loss: 1.7471 | Val f1: 0.5638 | Patience 7/50 | Best Model 
+[16/200]Epoch - Train loss: 0.1688 | Train f1: 0.9874 | Val loss: 2.0060 | Val f1: 0.6514 | Patience 8/50 | Best Model 
+[17/200]Epoch - Train loss: 0.1906 | Train f1: 0.9822 | Val loss: 1.4836 | Val f1: 0.6105 | Patience 9/50 | Best Model 
+[18/200]Epoch - Train loss: 0.1577 | Train f1: 0.9913 | Val loss: 1.4576 | Val f1: 0.6538 | Patience 10/50 | Best Model 
+[19/200]Epoch - Train loss: 0.1362 | Train f1: 0.9980 | Val loss: 1.5564 | Val f1: 0.7230 | Patience 11/50 | Best Model 
+[20/200]Epoch - Train loss: 0.1349 | Train f1: 0.9983 | Val loss: 1.2531 | Val f1: 0.7673 | Patience 12/50 | Best Model 
+[21/200]Epoch - Train loss: 0.1289 | Train f1: 0.9998 | Val loss: 1.2317 | Val f1: 0.7411 | Patience 13/50 | Best Model 
+[22/200]Epoch - Train loss: 0.1290 | Train f1: 0.9998 | Val loss: 1.3721 | Val f1: 0.7411 | Patience 14/50 | Best Model 
+[23/200]Epoch - Train loss: 0.1300 | Train f1: 0.9989 | Val loss: 1.4386 | Val f1: 0.7411 | Patience 15/50 | Best Model 
+[24/200]Epoch - Train loss: 0.1287 | Train f1: 0.9998 | Val loss: 1.4716 | Val f1: 0.7411 | Patience 16/50 | Best Model 
+[25/200]Epoch - Train loss: 0.1285 | Train f1: 0.9996 | Val loss: 1.3702 | Val f1: 0.7390 | Patience 17/50 | Best Model 
+[26/200]Epoch - Train loss: 0.1287 | Train f1: 0.9996 | Val loss: 1.5025 | Val f1: 0.7411 | Patience 18/50 | Best Model 
+[27/200]Epoch - Train loss: 0.1286 | Train f1: 0.9996 | Val loss: 1.5325 | Val f1: 0.7583 | Patience 19/50 | Best Model 
+[28/200]Epoch - Train loss: 0.1488 | Train f1: 0.9944 | Val loss: 1.3975 | Val f1: 0.7592 | Patience 20/50 | Best Model 
+[29/200]Epoch - Train loss: 0.1482 | Train f1: 0.9931 | Val loss: 2.0092 | Val f1: 0.6792 | Patience 21/50 | Best Model 
+[30/200]Epoch - Train loss: 0.1367 | Train f1: 0.9974 | Val loss: 2.1428 | Val f1: 0.6369 | Patience 22/50 | Best Model 
+[31/200]Epoch - Train loss: 0.1330 | Train f1: 0.9989 | Val loss: 1.7012 | Val f1: 0.7347 | Patience 23/50 | Best Model 
+[32/200]Epoch - Train loss: 0.1285 | Train f1: 0.9998 | Val loss: 1.6357 | Val f1: 0.7347 | Patience 24/50 | Best Model 
+[33/200]Epoch - Train loss: 0.1287 | Train f1: 0.9996 | Val loss: 1.6494 | Val f1: 0.7347 | Patience 25/50 | Best Model 
+[34/200]Epoch - Train loss: 0.1282 | Train f1: 0.9998 | Val loss: 1.6956 | Val f1: 0.7347 | Patience 26/50 | Best Model 
+[35/200]Epoch - Train loss: 0.1285 | Train f1: 0.9998 | Val loss: 1.7033 | Val f1: 0.7347 | Patience 27/50 | Best Model 
+[36/200]Epoch - Train loss: 0.1283 | Train f1: 0.9996 | Val loss: 1.7288 | Val f1: 0.7636 | Patience 28/50 | Best Model 
+[37/200]Epoch - Train loss: 0.1280 | Train f1: 0.9998 | Val loss: 1.7664 | Val f1: 0.7347 | Patience 29/50 | Best Model 
+[38/200]Epoch - Train loss: 0.1282 | Train f1: 0.9998 | Val loss: 1.8167 | Val f1: 0.7636 | Patience 30/50 | Best Model 
+[39/200]Epoch - Train loss: 0.1285 | Train f1: 0.9998 | Val loss: 1.7900 | Val f1: 0.7636 | Patience 31/50 | Best Model 
+[40/200]Epoch - Train loss: 0.1286 | Train f1: 0.9996 | Val loss: 1.7946 | Val f1: 0.7137 | Patience 32/50 | Best Model 
+[41/200]Epoch - Train loss: 0.1283 | Train f1: 0.9998 | Val loss: 1.7765 | Val f1: 0.7137 | Patience 33/50 | Best Model 
+[42/200]Epoch - Train loss: 0.1283 | Train f1: 0.9996 | Val loss: 1.7878 | Val f1: 0.7137 | Patience 34/50 | Best Model 
+[43/200]Epoch - Train loss: 0.1282 | Train f1: 0.9996 | Val loss: 1.7690 | Val f1: 0.7419 | Patience 35/50 | Best Model 
+[44/200]Epoch - Train loss: 0.1280 | Train f1: 0.9998 | Val loss: 1.8035 | Val f1: 0.7137 | Patience 36/50 | Best Model 
+[45/200]Epoch - Train loss: 0.1278 | Train f1: 1.0000 | Val loss: 1.8231 | Val f1: 0.7137 | Patience 37/50 | Best Model 
+[46/200]Epoch - Train loss: 0.1287 | Train f1: 0.9998 | Val loss: 1.8203 | Val f1: 0.7419 | Patience 38/50 | Best Model 
+[47/200]Epoch - Train loss: 0.1278 | Train f1: 1.0000 | Val loss: 1.8445 | Val f1: 0.7419 | Patience 39/50 | Best Model 
+[48/200]Epoch - Train loss: 0.1277 | Train f1: 1.0000 | Val loss: 1.8633 | Val f1: 0.7419 | Patience 40/50 | Best Model 
+[49/200]Epoch - Train loss: 0.1276 | Train f1: 1.0000 | Val loss: 1.8907 | Val f1: 0.7419 | Patience 41/50 | Best Model 
+[50/200]Epoch - Train loss: 0.1276 | Train f1: 1.0000 | Val loss: 1.9098 | Val f1: 0.7419 | Patience 42/50 | Best Model 
+[51/200]Epoch - Train loss: 0.1285 | Train f1: 0.9998 | Val loss: 1.8744 | Val f1: 0.7164 | Patience 43/50 | Best Model 
+[52/200]Epoch - Train loss: 0.1278 | Train f1: 1.0000 | Val loss: 1.9302 | Val f1: 0.7137 | Patience 44/50 | Best Model 
+Using device: cuda
+Loading SHAP values...
+Loading test configuration for E-10...
+
+Starting experiment: E-10
+================================================================================
+
+[Data Loading] use_chunked=True, chunk_size=500
+
+[ChunkedMixer] Processing train split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 290 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 4325 samples in 9 chunks
+
+  Combining 10 chunks...
+  Final shape: (4615, 500, 39), Total samples: 4615
+
+[ChunkedMixer] Processing val split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 41 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 1 samples in 1 chunks
+
+  Combining 2 chunks...
+  Final shape: (42, 500, 39), Total samples: 42
+
+[ChunkedMixer] Processing test split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 42 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 1 samples in 1 chunks
+
+  Combining 2 chunks...
+  Final shape: (43, 500, 39), Total samples: 43
+
+[Data Loading] use_chunked=True, chunk_size=500
+
+[ChunkedMixer] Processing train split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 290 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 4325 samples in 9 chunks
+
+  Combining 10 chunks...
+  Final shape: (4615, 500, 39), Total samples: 4615
+
+[ChunkedMixer] Processing val split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 41 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 1 samples in 1 chunks
+
+  Combining 2 chunks...
+  Final shape: (42, 500, 39), Total samples: 42
+
+[ChunkedMixer] Processing test split with chunk_size=500...
+  Loading emodb (real, ratio=1.0)...
+    Loaded 42 samples in 1 chunks
+  Loading CE-KO (synthetic, ratio=1.0)...
+    Loaded 1 samples in 1 chunks
+
+  Combining 2 chunks...
+  Final shape: (43, 500, 39), Total samples: 43
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[53/200]Epoch - Train loss: 0.1277 | Train f1: 1.0000 | Val loss: 1.9303 | Val f1: 0.7137 | Patience 45/50 | Best Model 
+[54/200]Epoch - Train loss: 0.1278 | Train f1: 0.9998 | Val loss: 1.9469 | Val f1: 0.7137 | Patience 46/50 | Best Model 
+[55/200]Epoch - Train loss: 0.1276 | Train f1: 1.0000 | Val loss: 1.9466 | Val f1: 0.7137 | Patience 47/50 | Best Model 
+[56/200]Epoch - Train loss: 0.1277 | Train f1: 1.0000 | Val loss: 1.9503 | Val f1: 0.7137 | Patience 48/50 | Best Model 
+[57/200]Epoch - Train loss: 0.1276 | Train f1: 1.0000 | Val loss: 1.9596 | Val f1: 0.7419 | Patience 49/50 | Best Model 
+[58/200]Epoch - Train loss: 0.1276 | Train f1: 1.0000 | Val loss: 1.9649 | Val f1: 0.7419 | Patience 50/50 | Best Model 
+
+Early stopping triggered at epoch 58
+Best epoch: 8
+--------------------------------------------------------------------------------
+Training completed!
+
+Evaluating on test set...
+
+================================================================================
+TEST RESULTS
+================================================================================
+
+Test F1 Score (Weighted): 0.7907
+
+Confusion Matrix:
+Predicted ->
+Actual ↓ | disgus | neutra |    sad |  angry |  happy |   fear |
+----------------------------------------------------------------
+ disgust |      3 |      0 |      0 |      0 |      0 |      0 |
+ neutral |      0 |      6 |      2 |      0 |      0 |      1 |
+     sad |      0 |      0 |      8 |      0 |      0 |      0 |
+   angry |      0 |      0 |      0 |      7 |      2 |      2 |
+   happy |      0 |      0 |      0 |      1 |      6 |      0 |
+    fear |      0 |      0 |      0 |      0 |      1 |      4 |
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     disgust     1.0000    1.0000    1.0000         3
+     neutral     1.0000    0.6667    0.8000         9
+         sad     0.8000    1.0000    0.8889         8
+       angry     0.8750    0.6364    0.7368        11
+       happy     0.6667    0.8571    0.7500         7
+        fear     0.5714    0.8000    0.6667         5
+
+    accuracy                         0.7907        43
+   macro avg     0.8188    0.8267    0.8071        43
+weighted avg     0.8267    0.7907    0.7907        43
+
+
+--------------------------------------------------------------------------------
+EXPLAINABILITY VERIFICATION (KL Divergence)
+--------------------------------------------------------------------------------
+Lower KL divergence = Better alignment with target SHAP distribution
+  angry   : 18.7587
+  disgust : 18.4025
+  fear    : 18.7597
+  happy   : 18.7614
+  neutral : 18.7063
+  sad     : 18.7628
+
+  Average KL Divergence: 18.6919
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3/hybrid_explainable_ser_v1.3_E-10_20251025_094556.log
+wandb: updating run metadata; uploading artifact run-r4hffr5o-test_confusion_matrix_table
+wandb: 
+wandb: Run history:
+wandb:     avg_kl_div ▁
+wandb:          epoch ▁▁▁▂▂▂▂▂▂▃▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇▇███
+wandb:        is_best ██▁▁██▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb:   kl_div_angry ▁
+wandb: kl_div_disgust ▁
+wandb:    kl_div_fear ▁
+wandb:   kl_div_happy ▁
+wandb: kl_div_neutral ▁
+wandb:     kl_div_sad ▁
+wandb:       patience ▁▁▁▁▁▁▁▁▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▇▇▇▇██
+wandb:            +26 ...
+wandb: 
+wandb: Run summary:
+wandb:     avg_kl_div 18.69187
+wandb:          epoch 58
+wandb:        is_best 0
+wandb:   kl_div_angry 18.75871
+wandb: kl_div_disgust 18.40246
+wandb:    kl_div_fear 18.75966
+wandb:   kl_div_happy 18.76137
+wandb: kl_div_neutral 18.70626
+wandb:     kl_div_sad 18.76277
+wandb:       patience 50
+wandb:            +26 ...
+wandb: 
+wandb: 🚀 View run hybrid_explainable_ser_v1.3_E-10 at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3/runs/r4hffr5o
+wandb: ⭐️ View project at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3
+wandb: Synced 5 W&B file(s), 1 media file(s), 2 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20251025_094556-r4hffr5o/logs
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 27: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+[WARNING] Could not determine dataset for sample 6: dict_keys(['length', 'emotion_id', 'class', 'uid', 'file_path'])
+================================================================================
+Experiment completed: E-10
+Test F1 Score: 0.7907
+================================================================================

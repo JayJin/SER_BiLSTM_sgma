@@ -1,0 +1,36 @@
+================================================================================
+EXPERIMENT: R-01
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3_test
+
+Test Configuration:
+  Real: ['ravdess', 0.75]
+  Synthetic: ['CR-EN', 0.25]
+  Language: en
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 10
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+Loading datasets...
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3_test/hybrid_explainable_ser_v1.3_test_R-01_20251025_152015.log

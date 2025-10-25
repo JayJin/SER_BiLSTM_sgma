@@ -1,0 +1,14 @@
+{"time":"2025-10-25T08:30:43.66031745Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T08:30:43.871548699Z","level":"INFO","msg":"stream: created new stream","id":"fhd292v8"}
+{"time":"2025-10-25T08:30:43.871613579Z","level":"INFO","msg":"handler: started","stream_id":"fhd292v8"}
+{"time":"2025-10-25T08:30:43.871757679Z","level":"INFO","msg":"stream: started","id":"fhd292v8"}
+{"time":"2025-10-25T08:30:43.871777219Z","level":"INFO","msg":"writer: started","stream_id":"fhd292v8"}
+{"time":"2025-10-25T08:30:43.871787109Z","level":"INFO","msg":"sender: started","stream_id":"fhd292v8"}
+{"time":"2025-10-25T08:30:44.141200605Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T08:30:44.237905171Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":15}
+{"time":"2025-10-25T08:50:16.702563497Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.885050727},{"desc":"uploading artifact run-fhd292v8-test_confusion_matrix_table","runtime_seconds":0.511377844},{"desc":"uploading media/table/test_confusion_matrix_table_58_8528f7e0f99494685ce0.table.json","runtime_seconds":0.090416511,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T08:50:17.266437385Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T08:50:17.43292839Z","level":"INFO","msg":"stream: closing","id":"fhd292v8"}
+{"time":"2025-10-25T08:50:17.43295078Z","level":"INFO","msg":"handler: closed","stream_id":"fhd292v8"}
+{"time":"2025-10-25T08:50:17.43306566Z","level":"INFO","msg":"sender: closed","stream_id":"fhd292v8"}
+{"time":"2025-10-25T08:50:17.43307967Z","level":"INFO","msg":"stream: closed","id":"fhd292v8"}

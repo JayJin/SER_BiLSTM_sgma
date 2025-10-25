@@ -1,0 +1,12 @@
+{"time":"2025-10-24T14:48:49.648908297Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:48:49.859171503Z","level":"INFO","msg":"stream: created new stream","id":"lc5h4rxu"}
+{"time":"2025-10-24T14:48:49.859289603Z","level":"INFO","msg":"handler: started","stream_id":"lc5h4rxu"}
+{"time":"2025-10-24T14:48:49.859421713Z","level":"INFO","msg":"stream: started","id":"lc5h4rxu"}
+{"time":"2025-10-24T14:48:49.859475603Z","level":"INFO","msg":"writer: started","stream_id":"lc5h4rxu"}
+{"time":"2025-10-24T14:48:49.859469643Z","level":"INFO","msg":"sender: started","stream_id":"lc5h4rxu"}
+{"time":"2025-10-24T14:53:47.789098299Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.918067992},{"desc":"uploading artifact run-lc5h4rxu-confusion_matrix_table","runtime_seconds":0.509750616,"subtasks":[{"desc":"confusion_matrix_table.table.json","runtime_seconds":0.086462145,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/confusion_matrix_table_131_1ab7c6597a625bba993a.table.json","runtime_seconds":0.094782818,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T14:53:48.412116572Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:53:48.561709372Z","level":"INFO","msg":"stream: closing","id":"lc5h4rxu"}
+{"time":"2025-10-24T14:53:48.561737082Z","level":"INFO","msg":"handler: closed","stream_id":"lc5h4rxu"}
+{"time":"2025-10-24T14:53:48.561848562Z","level":"INFO","msg":"sender: closed","stream_id":"lc5h4rxu"}
+{"time":"2025-10-24T14:53:48.561863072Z","level":"INFO","msg":"stream: closed","id":"lc5h4rxu"}

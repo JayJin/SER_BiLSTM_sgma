@@ -1,0 +1,14 @@
+{"time":"2025-10-24T16:55:30.640878139Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:55:30.84806835Z","level":"INFO","msg":"stream: created new stream","id":"tr535khc"}
+{"time":"2025-10-24T16:55:30.8481752Z","level":"INFO","msg":"handler: started","stream_id":"tr535khc"}
+{"time":"2025-10-24T16:55:30.8483417Z","level":"INFO","msg":"stream: started","id":"tr535khc"}
+{"time":"2025-10-24T16:55:30.84841083Z","level":"INFO","msg":"writer: started","stream_id":"tr535khc"}
+{"time":"2025-10-24T16:55:30.84842841Z","level":"INFO","msg":"sender: started","stream_id":"tr535khc"}
+{"time":"2025-10-24T16:55:31.15847027Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T16:55:31.194366928Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T16:57:26.682273282Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.915399648},{"desc":"uploading artifact run-tr535khc-confusion_matrix_table","runtime_seconds":0.498472639},{"desc":"uploading media/table/confusion_matrix_table_79_8526758dc9d102b6579a.table.json","runtime_seconds":0.089668328,"progress":"979B/979B"}],"total_operations":3}}
+{"time":"2025-10-24T16:57:27.177273978Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T16:57:27.332078088Z","level":"INFO","msg":"stream: closing","id":"tr535khc"}
+{"time":"2025-10-24T16:57:27.332102428Z","level":"INFO","msg":"handler: closed","stream_id":"tr535khc"}
+{"time":"2025-10-24T16:57:27.332218218Z","level":"INFO","msg":"sender: closed","stream_id":"tr535khc"}
+{"time":"2025-10-24T16:57:27.332229328Z","level":"INFO","msg":"stream: closed","id":"tr535khc"}

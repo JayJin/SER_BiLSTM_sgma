@@ -1,0 +1,14 @@
+{"time":"2025-10-25T12:05:59.540872375Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T12:05:59.747989611Z","level":"INFO","msg":"stream: created new stream","id":"7yijkesp"}
+{"time":"2025-10-25T12:05:59.748099221Z","level":"INFO","msg":"handler: started","stream_id":"7yijkesp"}
+{"time":"2025-10-25T12:05:59.748226741Z","level":"INFO","msg":"stream: started","id":"7yijkesp"}
+{"time":"2025-10-25T12:05:59.748294291Z","level":"INFO","msg":"writer: started","stream_id":"7yijkesp"}
+{"time":"2025-10-25T12:05:59.748314381Z","level":"INFO","msg":"sender: started","stream_id":"7yijkesp"}
+{"time":"2025-10-25T12:05:59.972406965Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T12:06:00.0495243Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":14}
+{"time":"2025-10-25T12:25:10.063353445Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.842017165},{"desc":"uploading artifact run-7yijkesp-test_confusion_matrix_table","runtime_seconds":0.485785121},{"desc":"uploading media/table/test_confusion_matrix_table_56_802bc3cb55ee95299e2a.table.json","runtime_seconds":0.093713114,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T12:25:10.524547204Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T12:25:10.656049095Z","level":"INFO","msg":"stream: closing","id":"7yijkesp"}
+{"time":"2025-10-25T12:25:10.656081095Z","level":"INFO","msg":"handler: closed","stream_id":"7yijkesp"}
+{"time":"2025-10-25T12:25:10.656232805Z","level":"INFO","msg":"sender: closed","stream_id":"7yijkesp"}
+{"time":"2025-10-25T12:25:10.656268415Z","level":"INFO","msg":"stream: closed","id":"7yijkesp"}

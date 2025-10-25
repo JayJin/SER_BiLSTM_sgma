@@ -1,0 +1,14 @@
+{"time":"2025-10-25T08:40:21.999547705Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T08:40:22.20963071Z","level":"INFO","msg":"stream: created new stream","id":"u500w7bx"}
+{"time":"2025-10-25T08:40:22.20974625Z","level":"INFO","msg":"handler: started","stream_id":"u500w7bx"}
+{"time":"2025-10-25T08:40:22.20988903Z","level":"INFO","msg":"stream: started","id":"u500w7bx"}
+{"time":"2025-10-25T08:40:22.20992886Z","level":"INFO","msg":"writer: started","stream_id":"u500w7bx"}
+{"time":"2025-10-25T08:40:22.20994149Z","level":"INFO","msg":"sender: started","stream_id":"u500w7bx"}
+{"time":"2025-10-25T08:40:22.421772369Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T08:40:22.575788042Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":17}
+{"time":"2025-10-25T09:07:56.663362864Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.875773456},{"desc":"uploading artifact run-u500w7bx-test_confusion_matrix_table","runtime_seconds":0.513784247},{"desc":"uploading media/table/test_confusion_matrix_table_79_70072a1155ce613ee532.table.json","runtime_seconds":0.100319212,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T09:07:57.250018513Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T09:07:57.369481586Z","level":"INFO","msg":"stream: closing","id":"u500w7bx"}
+{"time":"2025-10-25T09:07:57.369505986Z","level":"INFO","msg":"handler: closed","stream_id":"u500w7bx"}
+{"time":"2025-10-25T09:07:57.369706606Z","level":"INFO","msg":"sender: closed","stream_id":"u500w7bx"}
+{"time":"2025-10-25T09:07:57.369724386Z","level":"INFO","msg":"stream: closed","id":"u500w7bx"}

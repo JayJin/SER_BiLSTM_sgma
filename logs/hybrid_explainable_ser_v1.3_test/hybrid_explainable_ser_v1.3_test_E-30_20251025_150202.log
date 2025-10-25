@@ -1,0 +1,54 @@
+================================================================================
+EXPERIMENT: E-30
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3_test
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: [['CE-EN', 1.5], ['CE-KO', 1.5]]
+  Language: mix
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 20
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+[AUTO MEMORY OPTIMIZATION ENABLED]
+  Reason: total_ratio=4.0 >= 2.0
+  Settings: chunked=True, chunk_size=500, num_workers=0
+  Batch size reduced: 32 -> 16
+  Batch size set to minimum: 4 (ratio=4.0)
+
+[CHUNKED LOADING ENABLED]
+  Total data ratio: 4.0x
+  Chunk size: 500 samples
+  Num workers: 0
+  This will reduce memory usage but may slow down data loading
+
+Loading datasets...
+  Train samples: 9140
+  Val samples: 43
+  Test samples: 44
+
+[MEMORY OPTIMIZATION]
+  Dataset size: 9140 samples
+  Batch size: 4 -> 16
+  SHAP interval: 200

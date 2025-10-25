@@ -1,0 +1,14 @@
+{"time":"2025-10-25T10:25:26.135013721Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T10:25:26.347213546Z","level":"INFO","msg":"stream: created new stream","id":"s80gakio"}
+{"time":"2025-10-25T10:25:26.347327556Z","level":"INFO","msg":"handler: started","stream_id":"s80gakio"}
+{"time":"2025-10-25T10:25:26.347456656Z","level":"INFO","msg":"stream: started","id":"s80gakio"}
+{"time":"2025-10-25T10:25:26.347518606Z","level":"INFO","msg":"writer: started","stream_id":"s80gakio"}
+{"time":"2025-10-25T10:25:26.347527976Z","level":"INFO","msg":"sender: started","stream_id":"s80gakio"}
+{"time":"2025-10-25T10:25:26.540554434Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T10:25:26.590029405Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":15}
+{"time":"2025-10-25T10:44:38.684131455Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.875277107},{"desc":"uploading artifact run-s80gakio-test_confusion_matrix_table","runtime_seconds":0.497370707},{"desc":"uploading media/table/test_confusion_matrix_table_54_ac115c374a052a8171dc.table.json","runtime_seconds":0.093841956,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T10:44:39.119430513Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T10:44:39.265157853Z","level":"INFO","msg":"stream: closing","id":"s80gakio"}
+{"time":"2025-10-25T10:44:39.265187014Z","level":"INFO","msg":"handler: closed","stream_id":"s80gakio"}
+{"time":"2025-10-25T10:44:39.265304374Z","level":"INFO","msg":"sender: closed","stream_id":"s80gakio"}
+{"time":"2025-10-25T10:44:39.265333624Z","level":"INFO","msg":"stream: closed","id":"s80gakio"}

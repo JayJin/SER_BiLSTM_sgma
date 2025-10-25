@@ -1,0 +1,1 @@
+{"is_best":0,"train_loss":0.13095571679018791,"_wandb":{"runtime":819},"patience":50,"train_f1":1,"_step":53,"_timestamp":1.7613635184033408e+09,"val_loss":7.233355522155762,"_runtime":819.090431953,"epoch":53,"val_f1":0.25}

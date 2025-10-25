@@ -1,0 +1,98 @@
+wandb: Currently logged in as: jvidorca (jvidorca-sungkyunkwan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.2
+wandb: Run data is saved locally in /workspace/SER_BiLSTM_sgma/wandb/run-20251024_235531-r7oc2s9l
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hybrid_explainable_ser_v1.3_E-72
+wandb: ⭐️ View project at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP
+wandb: 🚀 View run at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/runs/r7oc2s9l
+================================================================================
+EXPERIMENT: E-72
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: [['CE-EN', 0.75], ['CE-KO', 0.75], ['CE-CH', 0.75], ['CE-JP', 0.75]]
+  Language: mix
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 2
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+Loading datasets...
+  Train samples: 13486
+  Val samples: 41
+  Test samples: 42
+
+Creating model...
+  Model parameters: 3,369,734
+
+Starting training...
+--------------------------------------------------------------------------------
+================================================================================
+E-72 QUICK TEST (2 EPOCHS)
+Testing: EmoDb + Multi-language Synthetic (EN+KO+CH+JP)
+================================================================================
+
+Using device: cuda
+Loading SHAP values...
+Loading test configuration for E-72...
+
+Starting experiment: E-72
+================================================================================
+[QUICK TEST MODE] Running 2 epochs only
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3/hybrid_explainable_ser_v1.3_E-72_20251024_235531.log
+wandb: updating run metadata
+wandb: 🚀 View run hybrid_explainable_ser_v1.3_E-72 at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/runs/r7oc2s9l
+wandb: ⭐️ View project at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20251024_235531-r7oc2s9l/logs
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/test_e72_quick.py", line 23, in <module>
+    main(test_case="E-72", version="v1.3")
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 222, in main
+    test_results = train_and_evaluate(
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 91, in train_and_evaluate
+    train_loss, train_f1, global_step = train_one_epoch(
+  File "/workspace/SER_BiLSTM_sgma/utils/training_utils.py", line 170, in train_one_epoch
+    outputs = model(features, shap_importance, return_intermediate=True)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/models/bilstm_mha_shap.py", line 312, in forward
+    attended, attention_weights = self.attention(lstm_out, shap_importance)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/models/bilstm_mha_shap.py", line 102, in forward
+    attention_weights = self.dropout(attention_weights)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/modules/dropout.py", line 73, in forward
+    return F.dropout(input, self.p, self.training, self.inplace)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/nn/functional.py", line 1418, in dropout
+    _VF.dropout_(input, p, training) if inplace else _VF.dropout(input, p, training)
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 2.32 GiB. GPU 0 has a total capacity of 23.64 GiB of which 684.81 MiB is free. Process 3983035 has 22.97 GiB memory in use. Of the allocated memory 22.44 GiB is allocated by PyTorch, and 78.65 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

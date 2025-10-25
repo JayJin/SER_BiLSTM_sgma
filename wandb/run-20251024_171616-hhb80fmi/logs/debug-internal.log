@@ -1,0 +1,6 @@
+{"time":"2025-10-24T17:16:17.162331147Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:16:17.385791128Z","level":"INFO","msg":"stream: created new stream","id":"hhb80fmi"}
+{"time":"2025-10-24T17:16:17.385867598Z","level":"INFO","msg":"handler: started","stream_id":"hhb80fmi"}
+{"time":"2025-10-24T17:16:17.385977879Z","level":"INFO","msg":"stream: started","id":"hhb80fmi"}
+{"time":"2025-10-24T17:16:17.386006789Z","level":"INFO","msg":"writer: started","stream_id":"hhb80fmi"}
+{"time":"2025-10-24T17:16:17.386002819Z","level":"INFO","msg":"sender: started","stream_id":"hhb80fmi"}

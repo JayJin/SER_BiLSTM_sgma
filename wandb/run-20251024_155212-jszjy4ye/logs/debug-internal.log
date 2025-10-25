@@ -1,0 +1,14 @@
+{"time":"2025-10-24T15:52:12.705011851Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T15:52:12.91904651Z","level":"INFO","msg":"stream: created new stream","id":"jszjy4ye"}
+{"time":"2025-10-24T15:52:12.91914676Z","level":"INFO","msg":"handler: started","stream_id":"jszjy4ye"}
+{"time":"2025-10-24T15:52:12.91923934Z","level":"INFO","msg":"stream: started","id":"jszjy4ye"}
+{"time":"2025-10-24T15:52:12.91926835Z","level":"INFO","msg":"writer: started","stream_id":"jszjy4ye"}
+{"time":"2025-10-24T15:52:12.91931602Z","level":"INFO","msg":"sender: started","stream_id":"jszjy4ye"}
+{"time":"2025-10-24T15:52:13.211466652Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T15:52:13.257804961Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T15:54:00.90310638Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.950937305},{"desc":"uploading artifact run-jszjy4ye-confusion_matrix_table","runtime_seconds":0.523576659},{"desc":"uploading media/table/confusion_matrix_table_63_729bc1aab855f701b6a3.table.json","runtime_seconds":0.096415113,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T15:54:01.387799937Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T15:54:01.502355369Z","level":"INFO","msg":"stream: closing","id":"jszjy4ye"}
+{"time":"2025-10-24T15:54:01.502381069Z","level":"INFO","msg":"handler: closed","stream_id":"jszjy4ye"}
+{"time":"2025-10-24T15:54:01.502492679Z","level":"INFO","msg":"sender: closed","stream_id":"jszjy4ye"}
+{"time":"2025-10-24T15:54:01.502509019Z","level":"INFO","msg":"stream: closed","id":"jszjy4ye"}

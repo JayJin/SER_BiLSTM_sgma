@@ -1,0 +1,3 @@
+wandb: Starting wandb agent 🕵️
+wandb: ERROR Find detailed error logs at: /workspace/SER_BiLSTM_sgma/wandb/debug-cli.root.log
+Error: Sweep jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/abc123xyz not found

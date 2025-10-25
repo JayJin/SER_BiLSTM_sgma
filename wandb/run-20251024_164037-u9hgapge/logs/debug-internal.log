@@ -1,0 +1,14 @@
+{"time":"2025-10-24T16:40:37.245958477Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:40:37.827668536Z","level":"INFO","msg":"stream: created new stream","id":"u9hgapge"}
+{"time":"2025-10-24T16:40:37.827779326Z","level":"INFO","msg":"handler: started","stream_id":"u9hgapge"}
+{"time":"2025-10-24T16:40:37.827915116Z","level":"INFO","msg":"stream: started","id":"u9hgapge"}
+{"time":"2025-10-24T16:40:37.827970766Z","level":"INFO","msg":"writer: started","stream_id":"u9hgapge"}
+{"time":"2025-10-24T16:40:37.828002376Z","level":"INFO","msg":"sender: started","stream_id":"u9hgapge"}
+{"time":"2025-10-24T16:40:38.141930921Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":37}
+{"time":"2025-10-24T16:40:38.2918469Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":5}
+{"time":"2025-10-24T16:44:36.443238419Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.926936526},{"desc":"uploading artifact run-u9hgapge-confusion_matrix_table","runtime_seconds":0.481139592},{"desc":"uploading media/table/confusion_matrix_table_100_3eb83a2344f393294d96.table.json","runtime_seconds":0.085098951,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T16:44:37.435409075Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T16:44:37.56310083Z","level":"INFO","msg":"stream: closing","id":"u9hgapge"}
+{"time":"2025-10-24T16:44:37.56312066Z","level":"INFO","msg":"handler: closed","stream_id":"u9hgapge"}
+{"time":"2025-10-24T16:44:37.56321629Z","level":"INFO","msg":"sender: closed","stream_id":"u9hgapge"}
+{"time":"2025-10-24T16:44:37.5632367Z","level":"INFO","msg":"stream: closed","id":"u9hgapge"}

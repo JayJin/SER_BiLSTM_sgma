@@ -1,0 +1,12 @@
+{"time":"2025-10-24T15:23:28.584233793Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T15:23:28.791549477Z","level":"INFO","msg":"stream: created new stream","id":"caxt4b40"}
+{"time":"2025-10-24T15:23:28.791639617Z","level":"INFO","msg":"handler: started","stream_id":"caxt4b40"}
+{"time":"2025-10-24T15:23:28.791806697Z","level":"INFO","msg":"stream: started","id":"caxt4b40"}
+{"time":"2025-10-24T15:23:28.791845197Z","level":"INFO","msg":"writer: started","stream_id":"caxt4b40"}
+{"time":"2025-10-24T15:23:28.791916407Z","level":"INFO","msg":"sender: started","stream_id":"caxt4b40"}
+{"time":"2025-10-24T15:25:25.53358954Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.853679836},{"desc":"uploading artifact run-caxt4b40-confusion_matrix_table","runtime_seconds":0.479435037},{"desc":"uploading media/table/confusion_matrix_table_122_a185e5e807fe5a68708c.table.json","runtime_seconds":0.094800776,"progress":"979B/979B"}],"total_operations":3}}
+{"time":"2025-10-24T15:25:26.029938759Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T15:25:26.19404252Z","level":"INFO","msg":"stream: closing","id":"caxt4b40"}
+{"time":"2025-10-24T15:25:26.1940655Z","level":"INFO","msg":"handler: closed","stream_id":"caxt4b40"}
+{"time":"2025-10-24T15:25:26.19417182Z","level":"INFO","msg":"sender: closed","stream_id":"caxt4b40"}
+{"time":"2025-10-24T15:25:26.19418387Z","level":"INFO","msg":"stream: closed","id":"caxt4b40"}

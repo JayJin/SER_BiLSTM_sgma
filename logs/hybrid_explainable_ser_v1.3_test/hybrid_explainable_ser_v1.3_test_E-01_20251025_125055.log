@@ -1,0 +1,115 @@
+================================================================================
+EXPERIMENT: E-01
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3_test
+
+Test Configuration:
+  Real: ['emodb', 0.75]
+  Synthetic: ['CE-EN', 0.25]
+  Language: en
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 10
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+Loading datasets...
+  Train samples: 1295
+  Val samples: 33
+  Test samples: 34
+
+[MEMORY OPTIMIZATION]
+  Dataset size: 1295 samples
+  Batch size: 32 -> 16
+  SHAP interval: 150
+
+Estimated GPU Memory Usage:
+  Model: 12 MB
+  Batch: 2 MB
+  Activations: 0 MB
+  Total: 14 MB (~0.0 GB)
+
+Creating model...
+  Model parameters: 3,369,734
+
+Starting training...
+--------------------------------------------------------------------------------
+[1/10]Epoch - Train loss: 1.1483 | Train f1: 0.5179 | Val loss: 1.2261 | Val f1: 0.3718 | Patience 0/50 | Best Model ★
+[2/10]Epoch - Train loss: 0.6764 | Train f1: 0.7168 | Val loss: 1.2388 | Val f1: 0.4412 | Patience 1/50 | Best Model 
+[3/10]Epoch - Train loss: 0.5084 | Train f1: 0.7741 | Val loss: 1.4287 | Val f1: 0.5169 | Patience 2/50 | Best Model 
+[4/10]Epoch - Train loss: 0.4074 | Train f1: 0.8171 | Val loss: 1.1748 | Val f1: 0.5072 | Patience 0/50 | Best Model ★
+[5/10]Epoch - Train loss: 0.2948 | Train f1: 0.8809 | Val loss: 1.1113 | Val f1: 0.5020 | Patience 0/50 | Best Model ★
+[6/10]Epoch - Train loss: 0.2361 | Train f1: 0.9123 | Val loss: 1.0709 | Val f1: 0.5851 | Patience 0/50 | Best Model ★
+[7/10]Epoch - Train loss: 0.1316 | Train f1: 0.9528 | Val loss: 1.0174 | Val f1: 0.5779 | Patience 0/50 | Best Model ★
+[8/10]Epoch - Train loss: 0.1062 | Train f1: 0.9613 | Val loss: 1.3058 | Val f1: 0.5072 | Patience 1/50 | Best Model 
+[9/10]Epoch - Train loss: 0.0874 | Train f1: 0.9699 | Val loss: 1.2875 | Val f1: 0.5560 | Patience 2/50 | Best Model 
+[10/10]Epoch - Train loss: 0.2247 | Train f1: 0.9304 | Val loss: 1.5929 | Val f1: 0.4335 | Patience 3/50 | Best Model 
+--------------------------------------------------------------------------------
+Training completed!
+
+Evaluating on test set...
+
+================================================================================
+TEST RESULTS
+================================================================================
+
+Test F1 Score (Weighted): 0.5333
+
+Confusion Matrix:
+Predicted ->
+Actual ↓ | disgus | neutra |    sad |  angry |  happy |   fear |
+----------------------------------------------------------------
+ disgust |      2 |      0 |      0 |      0 |      0 |      1 |
+ neutral |      0 |      2 |      4 |      0 |      1 |      2 |
+     sad |      0 |      0 |      5 |      0 |      0 |      0 |
+   angry |      0 |      0 |      0 |      4 |      5 |      0 |
+   happy |      0 |      0 |      0 |      0 |      5 |      0 |
+    fear |      0 |      0 |      1 |      1 |      0 |      1 |
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     disgust     1.0000    0.6667    0.8000         3
+     neutral     1.0000    0.2222    0.3636         9
+         sad     0.5000    1.0000    0.6667         5
+       angry     0.8000    0.4444    0.5714         9
+       happy     0.4545    1.0000    0.6250         5
+        fear     0.2500    0.3333    0.2857         3
+
+    accuracy                         0.5588        34
+   macro avg     0.6674    0.6111    0.5521        34
+weighted avg     0.7271    0.5588    0.5333        34
+
+
+--------------------------------------------------------------------------------
+EXPLAINABILITY VERIFICATION (KL Divergence)
+--------------------------------------------------------------------------------
+Lower KL divergence = Better alignment with target SHAP distribution
+  angry   : 18.7587
+  disgust : 18.4025
+  fear    : 18.2490
+  happy   : 18.7614
+  neutral : 18.7063
+  sad     : 18.7628
+
+  Average KL Divergence: 18.6068
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3_test/hybrid_explainable_ser_v1.3_test_E-01_20251025_125055.log

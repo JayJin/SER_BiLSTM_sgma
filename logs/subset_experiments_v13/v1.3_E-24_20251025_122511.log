@@ -1,0 +1,83 @@
+wandb: Currently logged in as: jvidorca (jvidorca-sungkyunkwan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.2
+wandb: Run data is saved locally in /workspace/SER_BiLSTM_sgma/wandb/run-20251025_122514-cnapp1dm
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hybrid_explainable_ser_v1.3_E-24
+wandb: ⭐️ View project at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3
+wandb: 🚀 View run at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3/runs/cnapp1dm
+================================================================================
+EXPERIMENT: E-24
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: ['CE-JP', 3.0]
+  Language: jp
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 200
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+[AUTO MEMORY OPTIMIZATION ENABLED]
+  Reason: total_ratio=4.0 >= 2.0
+  Settings: chunked=True, chunk_size=500, num_workers=0
+  Batch size reduced: 32 -> 16
+  Batch size set to minimum: 4 (ratio=4.0)
+
+[CHUNKED LOADING ENABLED]
+  Total data ratio: 4.0x
+  Chunk size: 500 samples
+  Num workers: 0
+  This will reduce memory usage but may slow down data loading
+
+Loading datasets...
+  Train samples: 4715
+  Val samples: 42
+  Test samples: 43
+
+[MEMORY OPTIMIZATION]
+  Dataset size: 4715 samples
+  Batch size: 4 -> 16
+  SHAP interval: 150
+
+Estimated GPU Memory Usage:
+  Model: 12 MB
+  Batch: 2 MB
+  Activations: 0 MB
+  Total: 14 MB (~0.0 GB)
+
+Creating model...
+  Model parameters: 3,369,734
+
+Starting training...
+--------------------------------------------------------------------------------
+/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/autograd/graph.py:841: UserWarning: Attempting to run cuBLAS, but there was no current CUDA context! Attempting to set the primary context... (Triggered internally at /pytorch/aten/src/ATen/cuda/CublasHandlePool.cpp:270.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+[1/200]Epoch - Train loss: 1.0922 | Train f1: 0.5896 | Val loss: 1.5708 | Val f1: 0.4220 | Patience 0/50 | Best Model ★
+[2/200]Epoch - Train loss: 0.6737 | Train f1: 0.7693 | Val loss: 1.5263 | Val f1: 0.4994 | Patience 0/50 | Best Model ★
+[3/200]Epoch - Train loss: 0.5495 | Train f1: 0.8367 | Val loss: 1.5216 | Val f1: 0.3691 | Patience 0/50 | Best Model ★
+[4/200]Epoch - Train loss: 0.4774 | Train f1: 0.8690 | Val loss: 1.2482 | Val f1: 0.6826 | Patience 0/50 | Best Model ★
+[5/200]Epoch - Train loss: 0.4040 | Train f1: 0.9036 | Val loss: 1.1549 | Val f1: 0.5383 | Patience 0/50 | Best Model ★
+[6/200]Epoch - Train loss: 0.3470 | Train f1: 0.9282 | Val loss: 1.4536 | Val f1: 0.6479 | Patience 1/50 | Best Model 
+[7/200]Epoch - Train loss: 0.3255 | Train f1: 0.9367 | Val loss: 1.4799 | Val f1: 0.5313 | Patience 2/50 | Best Model 
+[8/200]Epoch - Train loss: 0.2998 | Train f1: 0.9478 | Val loss: 1.4230 | Val f1: 0.6060 | Patience 3/50 | Best Model 

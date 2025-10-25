@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:16:55.643882335Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:16:55.853492708Z","level":"INFO","msg":"stream: created new stream","id":"aj318ron"}
+{"time":"2025-10-25T01:16:55.853573208Z","level":"INFO","msg":"handler: started","stream_id":"aj318ron"}
+{"time":"2025-10-25T01:16:55.853716698Z","level":"INFO","msg":"stream: started","id":"aj318ron"}
+{"time":"2025-10-25T01:16:55.853745278Z","level":"INFO","msg":"writer: started","stream_id":"aj318ron"}
+{"time":"2025-10-25T01:16:55.853803458Z","level":"INFO","msg":"sender: started","stream_id":"aj318ron"}
+{"time":"2025-10-25T01:16:56.12968381Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:16:56.187041252Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T01:19:02.749439546Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.884013426},{"desc":"uploading artifact run-aj318ron-test_confusion_matrix_table","runtime_seconds":0.498991461},{"desc":"uploading media/table/test_confusion_matrix_table_78_55ce223b5f32b0db38a4.table.json","runtime_seconds":0.092430911,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:19:03.188777447Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:19:03.339101557Z","level":"INFO","msg":"stream: closing","id":"aj318ron"}
+{"time":"2025-10-25T01:19:03.339121677Z","level":"INFO","msg":"handler: closed","stream_id":"aj318ron"}
+{"time":"2025-10-25T01:19:03.339220547Z","level":"INFO","msg":"sender: closed","stream_id":"aj318ron"}
+{"time":"2025-10-25T01:19:03.339243967Z","level":"INFO","msg":"stream: closed","id":"aj318ron"}

@@ -1,0 +1,14 @@
+{"time":"2025-10-24T18:01:17.719470866Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:01:17.918771798Z","level":"INFO","msg":"stream: created new stream","id":"2gvr5bs2"}
+{"time":"2025-10-24T18:01:17.918843688Z","level":"INFO","msg":"handler: started","stream_id":"2gvr5bs2"}
+{"time":"2025-10-24T18:01:17.918936529Z","level":"INFO","msg":"stream: started","id":"2gvr5bs2"}
+{"time":"2025-10-24T18:01:17.918963739Z","level":"INFO","msg":"writer: started","stream_id":"2gvr5bs2"}
+{"time":"2025-10-24T18:01:17.918979349Z","level":"INFO","msg":"sender: started","stream_id":"2gvr5bs2"}
+{"time":"2025-10-24T18:01:18.168234842Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T18:01:18.207133633Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T18:03:54.686904431Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.934764252},{"desc":"uploading artifact run-2gvr5bs2-test_confusion_matrix_table","runtime_seconds":0.523374219},{"desc":"uploading media/table/test_confusion_matrix_table_65_591ad32e939846ff5758.table.json","runtime_seconds":0.087613644,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:03:55.260506585Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:03:55.41916393Z","level":"INFO","msg":"stream: closing","id":"2gvr5bs2"}
+{"time":"2025-10-24T18:03:55.41918138Z","level":"INFO","msg":"handler: closed","stream_id":"2gvr5bs2"}
+{"time":"2025-10-24T18:03:55.41925038Z","level":"INFO","msg":"sender: closed","stream_id":"2gvr5bs2"}
+{"time":"2025-10-24T18:03:55.41926966Z","level":"INFO","msg":"stream: closed","id":"2gvr5bs2"}

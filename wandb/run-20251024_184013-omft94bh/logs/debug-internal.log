@@ -1,0 +1,12 @@
+{"time":"2025-10-24T18:40:13.409584321Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:40:13.621489366Z","level":"INFO","msg":"stream: created new stream","id":"omft94bh"}
+{"time":"2025-10-24T18:40:13.621558186Z","level":"INFO","msg":"handler: started","stream_id":"omft94bh"}
+{"time":"2025-10-24T18:40:13.621663096Z","level":"INFO","msg":"stream: started","id":"omft94bh"}
+{"time":"2025-10-24T18:40:13.621686366Z","level":"INFO","msg":"writer: started","stream_id":"omft94bh"}
+{"time":"2025-10-24T18:40:13.621705066Z","level":"INFO","msg":"sender: started","stream_id":"omft94bh"}
+{"time":"2025-10-24T18:41:51.913059629Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.956581237},{"desc":"uploading artifact run-omft94bh-test_confusion_matrix_table","runtime_seconds":0.501813339},{"desc":"uploading media/table/test_confusion_matrix_table_66_f320d59e9e5c8e23c8c3.table.json","runtime_seconds":0.087729702,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:41:52.563427526Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:41:52.726340738Z","level":"INFO","msg":"stream: closing","id":"omft94bh"}
+{"time":"2025-10-24T18:41:52.726359068Z","level":"INFO","msg":"handler: closed","stream_id":"omft94bh"}
+{"time":"2025-10-24T18:41:52.726444969Z","level":"INFO","msg":"sender: closed","stream_id":"omft94bh"}
+{"time":"2025-10-24T18:41:52.726468939Z","level":"INFO","msg":"stream: closed","id":"omft94bh"}
