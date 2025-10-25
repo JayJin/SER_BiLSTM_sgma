@@ -1,0 +1,14 @@
+{"time":"2025-10-24T16:45:05.166041228Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:45:05.371414967Z","level":"INFO","msg":"stream: created new stream","id":"uoejwd41"}
+{"time":"2025-10-24T16:45:05.371491007Z","level":"INFO","msg":"handler: started","stream_id":"uoejwd41"}
+{"time":"2025-10-24T16:45:05.371613667Z","level":"INFO","msg":"stream: started","id":"uoejwd41"}
+{"time":"2025-10-24T16:45:05.371641357Z","level":"INFO","msg":"writer: started","stream_id":"uoejwd41"}
+{"time":"2025-10-24T16:45:05.371665187Z","level":"INFO","msg":"sender: started","stream_id":"uoejwd41"}
+{"time":"2025-10-24T16:45:05.646000259Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T16:45:05.732747651Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T16:48:03.994305611Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.859670854},{"desc":"uploading artifact run-uoejwd41-confusion_matrix_table","runtime_seconds":0.499008031},{"desc":"uploading media/table/confusion_matrix_table_75_78a771e6e6b13844116c.table.json","runtime_seconds":0.096034022,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T16:48:04.507511257Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T16:48:04.646012224Z","level":"INFO","msg":"stream: closing","id":"uoejwd41"}
+{"time":"2025-10-24T16:48:04.646027684Z","level":"INFO","msg":"handler: closed","stream_id":"uoejwd41"}
+{"time":"2025-10-24T16:48:04.646112304Z","level":"INFO","msg":"sender: closed","stream_id":"uoejwd41"}
+{"time":"2025-10-24T16:48:04.646121154Z","level":"INFO","msg":"stream: closed","id":"uoejwd41"}

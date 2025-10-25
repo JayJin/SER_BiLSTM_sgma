@@ -1,0 +1,34 @@
+wandb_version: 1
+
+attention_dropout:
+  value: 0.27340731553262293
+batch_size:
+  value: 32
+fc_dropout:
+  value: 0.6175442978718684
+hidden_dim:
+  value: 128
+lambda_dist:
+  value: 0.0029805559517251824
+lambda_range:
+  value: 0.004042020494512108
+learning_rate:
+  value: 4.260605145657224e-05
+lstm_dropout:
+  value: 0.17759646295069925
+num_attention_heads:
+  value: 16
+num_lstm_layers:
+  value: 2
+optimizer:
+  value: adam
+scheduler:
+  value: cosine
+shap_alpha:
+  value: 0.1131710294712486
+test_case:
+  value: O-01
+version:
+  value: v1.3
+weight_decay:
+  value: 2.833924025607271e-05

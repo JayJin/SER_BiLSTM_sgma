@@ -1,0 +1,21 @@
+program: main.py
+method: bayes
+metric:
+  name: val_f1
+  goal: maximize
+
+parameters:
+  test_case:
+    value: "O-01"
+  
+  version:
+    value: "v1.3"
+  
+  learning_rate:
+    values: [0.0001, 0.001]
+  
+  batch_size:
+    values: [32, 64]
+  
+  hidden_dim:
+    values: [128, 256]

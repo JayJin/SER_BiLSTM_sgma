@@ -1,0 +1,14 @@
+{"time":"2025-10-24T18:07:08.623887428Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:07:08.843326206Z","level":"INFO","msg":"stream: created new stream","id":"hn6bmpjc"}
+{"time":"2025-10-24T18:07:08.843399486Z","level":"INFO","msg":"handler: started","stream_id":"hn6bmpjc"}
+{"time":"2025-10-24T18:07:08.843477076Z","level":"INFO","msg":"stream: started","id":"hn6bmpjc"}
+{"time":"2025-10-24T18:07:08.843508856Z","level":"INFO","msg":"writer: started","stream_id":"hn6bmpjc"}
+{"time":"2025-10-24T18:07:08.843510686Z","level":"INFO","msg":"sender: started","stream_id":"hn6bmpjc"}
+{"time":"2025-10-24T18:07:09.151691415Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T18:07:09.181442239Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T18:11:05.345304669Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.908615668},{"desc":"uploading artifact run-hn6bmpjc-test_confusion_matrix_table","runtime_seconds":0.524964762},{"desc":"uploading media/table/test_confusion_matrix_table_65_bb0002890f3b9c7513a6.table.json","runtime_seconds":0.105065371,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:11:05.86949793Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:11:06.005693697Z","level":"INFO","msg":"stream: closing","id":"hn6bmpjc"}
+{"time":"2025-10-24T18:11:06.005715017Z","level":"INFO","msg":"handler: closed","stream_id":"hn6bmpjc"}
+{"time":"2025-10-24T18:11:06.005831177Z","level":"INFO","msg":"sender: closed","stream_id":"hn6bmpjc"}
+{"time":"2025-10-24T18:11:06.005849037Z","level":"INFO","msg":"stream: closed","id":"hn6bmpjc"}

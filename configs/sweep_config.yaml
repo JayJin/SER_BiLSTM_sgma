@@ -1,0 +1,158 @@
+# Wandb Sweep Configuration for Hybrid Explainable SER
+# Target: O-01 case (ravdess 100% real dataset)
+# Goal: Find optimal hyperparameters for SHAP-based SER model
+
+program: main.py
+method: bayes  # Bayesian optimization for efficient search
+metric:
+  name: val_f1
+  goal: maximize
+
+parameters:
+  # Test configuration
+  test_case:
+    value: "O-01"
+  
+  # Model version
+  version:
+    value: "v1.3"  # Full hybrid model
+  
+  # Critical Training Parameters
+  learning_rate:
+    distribution: log_uniform_values
+    min: 0.00001
+    max: 0.01
+    # Rationale: 
+    # - Too high (>0.01): Unstable training, loss explosion
+    # - Too low (<1e-5): Extremely slow convergence
+    # - Log scale: LR sensitivity is logarithmic
+    # - SER_w2v2MHA logs show best results at 5e-5 ~ 1e-4
+  
+  batch_size:
+    values: [16, 32, 64, 128]
+    # Rationale:
+    # - 16: More gradient updates, better for small datasets (ravdess ~1440 samples)
+    # - 32: Baseline, balanced
+    # - 64: Faster training, stable gradients (SER_w2v2MHA used this)
+    # - 128: Risk of insufficient updates for small dataset
+  
+  # Model Architecture Parameters
+  hidden_dim:
+    values: [128, 256, 512]
+    # Rationale:
+    # - 128: Lighter model, less overfitting risk for small dataset
+    # - 256: Current baseline
+    # - 512: Higher capacity, may overfit on small dataset
+    # - BiLSTM output = 2 * hidden_dim (bidirectional)
+  
+  num_lstm_layers:
+    values: [1, 2, 3]
+    # Rationale:
+    # - 1: Simplest, fast training, less overfitting
+    # - 2: Current baseline, moderate complexity
+    # - 3: Deeper temporal modeling, risk of overfitting
+  
+  num_attention_heads:
+    values: [4, 8, 16]
+    # Rationale:
+    # - 4: Lighter attention, faster computation
+    # - 8: Current baseline (standard transformer head count)
+    # - 16: More diverse attention patterns, higher computation
+    # - Must divide hidden_dim evenly
+  
+  # Regularization Parameters
+  lstm_dropout:
+    distribution: uniform
+    min: 0.1
+    max: 0.5
+    # Rationale:
+    # - LSTM dropout prevents temporal overfitting
+    # - 0.1-0.3: Light regularization
+    # - 0.3-0.5: Strong regularization (current 0.3)
+  
+  attention_dropout:
+    distribution: uniform
+    min: 0.0
+    max: 0.3
+    # Rationale:
+    # - Attention dropout for attention score robustness
+    # - 0.0: No dropout (attention may be important)
+    # - 0.1-0.3: Moderate regularization
+  
+  fc_dropout:
+    distribution: uniform
+    min: 0.3
+    max: 0.7
+    # Rationale:
+    # - FC layer dropout for classification robustness
+    # - 0.3-0.5: Moderate regularization
+    # - 0.5-0.7: Strong regularization (current 0.5)
+  
+  weight_decay:
+    distribution: log_uniform_values
+    min: 0.000001
+    max: 0.0001
+    # Rationale:
+    # - L2 regularization for weight magnitude control
+    # - 1e-6: Very light regularization
+    # - 1e-4: Strong regularization
+    # - Current: 1e-5 (moderate)
+  
+  # SHAP-specific Parameters
+  shap_alpha:
+    distribution: uniform
+    min: 0.1
+    max: 1.0
+    # Rationale:
+    # - Controls SHAP bias strength in attention
+    # - 0.1: Weak SHAP influence, mostly learned attention
+    # - 0.5: Balanced (current baseline)
+    # - 1.0: Strong SHAP influence, knowledge-driven attention
+    # - This is CRITICAL for explainability-driven learning
+  
+  lambda_dist:
+    distribution: log_uniform_values
+    min: 0.001
+    max: 1.0
+    # Rationale:
+    # - KL divergence loss weight for SHAP distribution matching
+    # - 0.001: Very weak constraint
+    # - 0.1: Current baseline
+    # - 1.0: Strong distribution enforcement (may hurt task performance)
+  
+  lambda_range:
+    distribution: log_uniform_values
+    min: 0.001
+    max: 0.1
+    # Rationale:
+    # - Hinge loss weight for feature range constraints
+    # - 0.001: Very weak constraint
+    # - 0.01: Current baseline
+    # - 0.1: Strong range enforcement
+  
+  # Optimizer Parameters
+  optimizer:
+    values: ["adam", "adamw"]
+    # Rationale:
+    # - adam: Standard, no weight decay in optimizer
+    # - adamw: Decoupled weight decay, better generalization
+  
+  scheduler:
+    values: ["reduce_on_plateau", "cosine"]
+    # Rationale:
+    # - reduce_on_plateau: Adaptive LR reduction when plateau detected
+    # - cosine: Smooth annealing, good for longer training
+
+# Early stopping configuration
+early_terminate:
+  type: hyperband
+  min_iter: 20
+  eta: 2
+  # Rationale:
+  # - Stop poorly performing runs early (after 20 epochs)
+  # - Save compute resources for promising configurations
+  # - Hyperband: Successive halving for efficient search
+
+# Fixed parameters (not optimized)
+# Note: wandb sweep automatically passes parameters as --key value
+# The main.py argparse will handle these

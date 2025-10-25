@@ -1,0 +1,14 @@
+{"time":"2025-10-25T00:19:20.049228388Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T00:19:20.259443248Z","level":"INFO","msg":"stream: created new stream","id":"sqjlmd6p"}
+{"time":"2025-10-25T00:19:20.259547818Z","level":"INFO","msg":"handler: started","stream_id":"sqjlmd6p"}
+{"time":"2025-10-25T00:19:20.259710228Z","level":"INFO","msg":"stream: started","id":"sqjlmd6p"}
+{"time":"2025-10-25T00:19:20.259776958Z","level":"INFO","msg":"writer: started","stream_id":"sqjlmd6p"}
+{"time":"2025-10-25T00:19:20.259811128Z","level":"INFO","msg":"sender: started","stream_id":"sqjlmd6p"}
+{"time":"2025-10-25T00:19:20.594024755Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T00:19:20.661380553Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":9}
+{"time":"2025-10-25T00:21:32.628791993Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.922679042},{"desc":"uploading artifact run-sqjlmd6p-test_confusion_matrix_table","runtime_seconds":0.520768047},{"desc":"uploading media/table/test_confusion_matrix_table_71_2a42b47ff8b0dbe9547f.table.json","runtime_seconds":0.106650672,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T00:21:33.062230334Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T00:21:33.2322834Z","level":"INFO","msg":"stream: closing","id":"sqjlmd6p"}
+{"time":"2025-10-25T00:21:33.23230169Z","level":"INFO","msg":"handler: closed","stream_id":"sqjlmd6p"}
+{"time":"2025-10-25T00:21:33.23238675Z","level":"INFO","msg":"sender: closed","stream_id":"sqjlmd6p"}
+{"time":"2025-10-25T00:21:33.23239776Z","level":"INFO","msg":"stream: closed","id":"sqjlmd6p"}

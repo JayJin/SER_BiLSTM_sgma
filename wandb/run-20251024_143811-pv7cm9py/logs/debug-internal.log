@@ -1,0 +1,14 @@
+{"time":"2025-10-24T14:38:11.729439857Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:38:11.938721242Z","level":"INFO","msg":"stream: created new stream","id":"pv7cm9py"}
+{"time":"2025-10-24T14:38:11.938853822Z","level":"INFO","msg":"handler: started","stream_id":"pv7cm9py"}
+{"time":"2025-10-24T14:38:11.938988652Z","level":"INFO","msg":"stream: started","id":"pv7cm9py"}
+{"time":"2025-10-24T14:38:11.939032872Z","level":"INFO","msg":"sender: started","stream_id":"pv7cm9py"}
+{"time":"2025-10-24T14:38:11.939043792Z","level":"INFO","msg":"writer: started","stream_id":"pv7cm9py"}
+{"time":"2025-10-24T14:38:12.222773482Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T14:38:12.303585368Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T14:40:12.393417736Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":2.214127157},{"desc":"uploading history steps 64-73, console lines 109-169","runtime_seconds":0.074917841}],"total_operations":2}}
+{"time":"2025-10-24T14:40:13.003150803Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:40:17.023469171Z","level":"INFO","msg":"stream: closing","id":"pv7cm9py"}
+{"time":"2025-10-24T14:40:17.023517952Z","level":"INFO","msg":"handler: closed","stream_id":"pv7cm9py"}
+{"time":"2025-10-24T14:40:17.023692792Z","level":"INFO","msg":"sender: closed","stream_id":"pv7cm9py"}
+{"time":"2025-10-24T14:40:17.023756942Z","level":"INFO","msg":"stream: closed","id":"pv7cm9py"}

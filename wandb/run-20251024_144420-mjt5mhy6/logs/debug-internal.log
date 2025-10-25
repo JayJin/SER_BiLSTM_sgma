@@ -1,0 +1,14 @@
+{"time":"2025-10-24T14:44:20.241248834Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:44:24.455175782Z","level":"INFO","msg":"stream: created new stream","id":"mjt5mhy6"}
+{"time":"2025-10-24T14:44:24.455268902Z","level":"INFO","msg":"handler: started","stream_id":"mjt5mhy6"}
+{"time":"2025-10-24T14:44:24.455363872Z","level":"INFO","msg":"stream: started","id":"mjt5mhy6"}
+{"time":"2025-10-24T14:44:24.455393812Z","level":"INFO","msg":"writer: started","stream_id":"mjt5mhy6"}
+{"time":"2025-10-24T14:44:24.455439712Z","level":"INFO","msg":"sender: started","stream_id":"mjt5mhy6"}
+{"time":"2025-10-24T14:44:24.775343781Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T14:44:24.808187395Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T14:46:03.043347818Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.904443377},{"desc":"uploading artifact run-mjt5mhy6-confusion_matrix_table","runtime_seconds":0.512346908,"subtasks":[{"desc":"confusion_matrix_table.table.json","runtime_seconds":0.164021937,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/confusion_matrix_table_62_ff1b3b492f5524e42574.table.json","runtime_seconds":0.09939002,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T14:46:03.670708432Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:46:03.839421911Z","level":"INFO","msg":"stream: closing","id":"mjt5mhy6"}
+{"time":"2025-10-24T14:46:03.839441331Z","level":"INFO","msg":"handler: closed","stream_id":"mjt5mhy6"}
+{"time":"2025-10-24T14:46:03.839543631Z","level":"INFO","msg":"sender: closed","stream_id":"mjt5mhy6"}
+{"time":"2025-10-24T14:46:03.839553031Z","level":"INFO","msg":"stream: closed","id":"mjt5mhy6"}

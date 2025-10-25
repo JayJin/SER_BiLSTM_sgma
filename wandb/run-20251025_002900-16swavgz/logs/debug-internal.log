@@ -1,0 +1,14 @@
+{"time":"2025-10-25T00:29:00.261807282Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T00:29:00.469889337Z","level":"INFO","msg":"stream: created new stream","id":"16swavgz"}
+{"time":"2025-10-25T00:29:00.470007037Z","level":"INFO","msg":"handler: started","stream_id":"16swavgz"}
+{"time":"2025-10-25T00:29:00.470160537Z","level":"INFO","msg":"stream: started","id":"16swavgz"}
+{"time":"2025-10-25T00:29:00.470235307Z","level":"INFO","msg":"writer: started","stream_id":"16swavgz"}
+{"time":"2025-10-25T00:29:00.470256527Z","level":"INFO","msg":"sender: started","stream_id":"16swavgz"}
+{"time":"2025-10-25T00:29:00.797162766Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T00:29:00.819025564Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":9}
+{"time":"2025-10-25T00:31:02.478096008Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.852834576},{"desc":"uploading artifact run-16swavgz-test_confusion_matrix_table","runtime_seconds":0.492965831},{"desc":"uploading media/table/test_confusion_matrix_table_78_55ce223b5f32b0db38a4.table.json","runtime_seconds":0.079195173,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T00:31:02.95978338Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T00:31:03.108691398Z","level":"INFO","msg":"stream: closing","id":"16swavgz"}
+{"time":"2025-10-25T00:31:03.108714358Z","level":"INFO","msg":"handler: closed","stream_id":"16swavgz"}
+{"time":"2025-10-25T00:31:03.108811268Z","level":"INFO","msg":"sender: closed","stream_id":"16swavgz"}
+{"time":"2025-10-25T00:31:03.108834158Z","level":"INFO","msg":"stream: closed","id":"16swavgz"}

@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:08:22.483739457Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:08:22.698560735Z","level":"INFO","msg":"stream: created new stream","id":"pa66q1zk"}
+{"time":"2025-10-25T01:08:22.698669275Z","level":"INFO","msg":"handler: started","stream_id":"pa66q1zk"}
+{"time":"2025-10-25T01:08:22.698812245Z","level":"INFO","msg":"stream: started","id":"pa66q1zk"}
+{"time":"2025-10-25T01:08:22.698896085Z","level":"INFO","msg":"writer: started","stream_id":"pa66q1zk"}
+{"time":"2025-10-25T01:08:22.698908325Z","level":"INFO","msg":"sender: started","stream_id":"pa66q1zk"}
+{"time":"2025-10-25T01:08:22.981946712Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:08:23.105742052Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T01:10:31.858802258Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.938185407},{"desc":"uploading artifact run-pa66q1zk-test_confusion_matrix_table","runtime_seconds":0.53358401,"subtasks":[{"desc":"test_confusion_matrix_table.table.json","runtime_seconds":0.131110426,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/test_confusion_matrix_table_69_2a42b47ff8b0dbe9547f.table.json","runtime_seconds":0.114396123,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:10:32.471173676Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:10:32.62650499Z","level":"INFO","msg":"stream: closing","id":"pa66q1zk"}
+{"time":"2025-10-25T01:10:32.62652824Z","level":"INFO","msg":"handler: closed","stream_id":"pa66q1zk"}
+{"time":"2025-10-25T01:10:32.62662387Z","level":"INFO","msg":"sender: closed","stream_id":"pa66q1zk"}
+{"time":"2025-10-25T01:10:32.62665077Z","level":"INFO","msg":"stream: closed","id":"pa66q1zk"}

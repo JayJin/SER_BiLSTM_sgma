@@ -1,0 +1,1 @@
+{"val_loss":7.233355522155762,"_runtime":897.239172571,"train_loss":0.13095571679018791,"_step":53,"val_f1":0.25,"is_best":0,"epoch":53,"_timestamp":1.7613855510092437e+09,"train_f1":1,"patience":50,"_wandb":{"runtime":897}}

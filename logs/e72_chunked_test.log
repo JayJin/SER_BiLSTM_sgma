@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 17, in <module>
+    from data.data_loader import SHAPValueLoader, create_dataloaders
+  File "/workspace/SER_BiLSTM_sgma/data/data_loader.py", line 7, in <module>
+    import pandas as pd
+ModuleNotFoundError: No module named 'pandas'

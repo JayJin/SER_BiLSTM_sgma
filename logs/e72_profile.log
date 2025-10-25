@@ -1,0 +1,78 @@
+E-72 Data Loading Profiling
+============================================================
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: [['CE-EN', 0.75], ['CE-KO', 0.75], ['CE-CH', 0.75], ['CE-JP', 0.75]]
+
+============================================================
+Profiling: Load SHAP values
+============================================================
+Time: 0.01s
+
+============================================================
+Profiling: Initialize FeatureLoader
+============================================================
+Time: 0.00s
+
+============================================================
+Profiling: Initialize DatasetMixer
+============================================================
+Time: 0.00s
+
+============================================================
+Profiling: Mix train dataset
+============================================================
+  Mixing train data...
+  [DatasetMixer] Padding/truncating to max_seq_len=500
+    Processed 5/5 feature arrays
+  [DatasetMixer] Concatenating 5 arrays...
+  [DatasetMixer] Final shape: (13486, 500, 39)
+  Train samples: 13486
+  Features shape: (13486, 500, 39)
+Time: 2.39s
+
+============================================================
+Profiling: Mix val dataset
+============================================================
+  Mixing val data...
+  [DatasetMixer] Padding/truncating to max_seq_len=500
+    Processed 5/5 feature arrays
+  [DatasetMixer] Concatenating 5 arrays...
+  [DatasetMixer] Final shape: (41, 500, 39)
+  Val samples: 41
+  Features shape: (41, 500, 39)
+Time: 0.01s
+
+============================================================
+Profiling: Mix test dataset
+============================================================
+  Mixing test data...
+  [DatasetMixer] Padding/truncating to max_seq_len=500
+    Processed 5/5 feature arrays
+  [DatasetMixer] Concatenating 5 arrays...
+  [DatasetMixer] Final shape: (42, 500, 39)
+  Test samples: 42
+  Features shape: (42, 500, 39)
+Time: 0.01s
+
+============================================================
+SUMMARY
+============================================================
+1. Load SHAP values:          0.01s
+2. Init FeatureLoader:        0.00s
+3. Init DatasetMixer:         0.00s
+4. Mix train dataset:         2.39s  (13486 samples)
+5. Mix val dataset:           0.01s  (41 samples)
+6. Mix test dataset:          0.01s  (42 samples)
+============================================================
+TOTAL:                        2.42s
+============================================================
+
+Bottleneck Analysis (sorted by time):
+  Mix train           :     2.39s ( 98.8%)
+  Mix val             :     0.01s (  0.5%)
+  Load SHAP           :     0.01s (  0.4%)
+  Mix test            :     0.01s (  0.4%)
+  Init Loader         :     0.00s (  0.0%)
+  Init Mixer          :     0.00s (  0.0%)

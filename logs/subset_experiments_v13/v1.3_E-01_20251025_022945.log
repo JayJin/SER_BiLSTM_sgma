@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 19, in <module>
+    from utils.training_utils import (
+  File "/workspace/SER_BiLSTM_sgma/utils/training_utils.py", line 11, in <module>
+    from sklearn.metrics import f1_score, confusion_matrix, classification_report
+ModuleNotFoundError: No module named 'sklearn'

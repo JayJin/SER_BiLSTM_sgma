@@ -1,0 +1,14 @@
+{"time":"2025-10-24T16:00:13.396896952Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:00:13.665792939Z","level":"INFO","msg":"stream: created new stream","id":"5u51gtwd"}
+{"time":"2025-10-24T16:00:13.665896969Z","level":"INFO","msg":"handler: started","stream_id":"5u51gtwd"}
+{"time":"2025-10-24T16:00:13.665992689Z","level":"INFO","msg":"stream: started","id":"5u51gtwd"}
+{"time":"2025-10-24T16:00:13.666030279Z","level":"INFO","msg":"writer: started","stream_id":"5u51gtwd"}
+{"time":"2025-10-24T16:00:13.666058339Z","level":"INFO","msg":"sender: started","stream_id":"5u51gtwd"}
+{"time":"2025-10-24T16:00:13.928174329Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":37}
+{"time":"2025-10-24T16:00:13.957859661Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":5}
+{"time":"2025-10-24T16:02:10.680130286Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":4.927165698},{"desc":"uploading artifact run-5u51gtwd-confusion_matrix_table","runtime_seconds":0.521028496,"subtasks":[{"desc":"confusion_matrix_table.table.json","runtime_seconds":0.138642828,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/confusion_matrix_table_85_45b9cb26ffa5f406ac5d.table.json","runtime_seconds":0.114757752,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T16:02:11.323222252Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T16:02:11.469288698Z","level":"INFO","msg":"stream: closing","id":"5u51gtwd"}
+{"time":"2025-10-24T16:02:11.469311538Z","level":"INFO","msg":"handler: closed","stream_id":"5u51gtwd"}
+{"time":"2025-10-24T16:02:11.469435258Z","level":"INFO","msg":"sender: closed","stream_id":"5u51gtwd"}
+{"time":"2025-10-24T16:02:11.469462938Z","level":"INFO","msg":"stream: closed","id":"5u51gtwd"}

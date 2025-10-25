@@ -1,0 +1,54 @@
+{
+  "os": "Linux-6.5.0-35-generic-x86_64-with-glibc2.35",
+  "python": "CPython 3.10.12",
+  "startedAt": "2025-10-24T17:07:09.262807Z",
+  "args": [
+    "--attention_dropout=0.2693940360757661",
+    "--batch_size=32",
+    "--fc_dropout=0.5218250192981279",
+    "--hidden_dim=512",
+    "--lambda_dist=0.10674895528110988",
+    "--lambda_range=0.011485851798060944",
+    "--learning_rate=0.0002911887461851886",
+    "--lstm_dropout=0.3432404032797557",
+    "--num_attention_heads=16",
+    "--num_lstm_layers=1",
+    "--optimizer=adamw",
+    "--scheduler=cosine",
+    "--shap_alpha=0.6137285718536558",
+    "--test_case=O-01",
+    "--version=v1.3",
+    "--weight_decay=2.9362285242006977e-05"
+  ],
+  "program": "/workspace/SER_BiLSTM_sgma/main.py",
+  "codePath": "main.py",
+  "codePathLocal": "main.py",
+  "email": "jvidorca@gmail.com",
+  "root": "/workspace/SER_BiLSTM_sgma",
+  "host": "a04c1765b6e1",
+  "executable": "/workspace/SER_BiLSTM_sgma/venv/bin/python",
+  "cpu_count": 24,
+  "cpu_count_logical": 48,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "21474836480",
+      "used": "4770885632"
+    }
+  },
+  "memory": {
+    "total": "270107082752"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4090",
+      "memoryTotal": "25757220864",
+      "cudaCores": 16384,
+      "architecture": "Ada",
+      "uuid": "GPU-45819b2b-3135-7ef5-77dd-582be88fd5da"
+    }
+  ],
+  "cudaVersion": "12.4",
+  "writerId": "rl1tdnrdxft9rd6atw9n11wv2epw2mxn"
+}

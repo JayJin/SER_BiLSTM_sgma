@@ -1,0 +1,8 @@
+{"time":"2025-10-24T16:11:13.725496904Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:11:13.934904531Z","level":"INFO","msg":"stream: created new stream","id":"kumi6ge1"}
+{"time":"2025-10-24T16:11:13.935009751Z","level":"INFO","msg":"handler: started","stream_id":"kumi6ge1"}
+{"time":"2025-10-24T16:11:13.935152341Z","level":"INFO","msg":"stream: started","id":"kumi6ge1"}
+{"time":"2025-10-24T16:11:13.935211411Z","level":"INFO","msg":"writer: started","stream_id":"kumi6ge1"}
+{"time":"2025-10-24T16:11:13.935228221Z","level":"INFO","msg":"sender: started","stream_id":"kumi6ge1"}
+{"time":"2025-10-24T16:11:14.246917538Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T16:11:14.308402755Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}

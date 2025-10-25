@@ -1,0 +1,71 @@
+wandb: Currently logged in as: jvidorca (jvidorca-sungkyunkwan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.2
+wandb: Run data is saved locally in /workspace/SER_BiLSTM_sgma/wandb/run-20251024_233324-10h5i06i
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hybrid_explainable_ser_v1.3_E-72
+wandb: ⭐️ View project at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP
+wandb: 🚀 View run at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/runs/10h5i06i
+================================================================================
+EXPERIMENT: E-72
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3
+
+Test Configuration:
+  Real: ['emodb', 1.0]
+  Synthetic: [['CE-EN', 0.75], ['CE-KO', 0.75], ['CE-CH', 0.75], ['CE-JP', 0.75]]
+  Language: mix
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 2
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+Loading datasets...
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3/hybrid_explainable_ser_v1.3_E-72_20251024_233324.log
+wandb: updating run metadata
+wandb: 🚀 View run hybrid_explainable_ser_v1.3_E-72 at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/runs/10h5i06i
+wandb: ⭐️ View project at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20251024_233324-10h5i06i/logs
+================================================================================
+E-72 QUICK TEST (2 EPOCHS)
+Testing: EmoDb + Multi-language Synthetic (EN+KO+CH+JP)
+================================================================================
+
+Using device: cuda
+Loading SHAP values...
+Loading test configuration for E-72...
+
+Starting experiment: E-72
+================================================================================
+[QUICK TEST MODE] Running 2 epochs only
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/test_e72_quick.py", line 23, in <module>
+    main(test_case="E-72", version="v1.3")
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 222, in main
+    test_results = train_and_evaluate(
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 55, in train_and_evaluate
+    train_loader, val_loader, test_loader = create_dataloaders(
+  File "/workspace/SER_BiLSTM_sgma/data/data_loader.py", line 253, in create_dataloaders
+    train_samples, train_features = mixer.mix_datasets(test_config, 'train')
+  File "/workspace/SER_BiLSTM_sgma/data/data_loader.py", line 199, in mix_datasets
+    mixed_features = np.concatenate(all_features, axis=0)
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 898 and the array at index 1 has size 961

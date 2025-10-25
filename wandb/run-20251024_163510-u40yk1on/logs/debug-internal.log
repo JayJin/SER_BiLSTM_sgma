@@ -1,0 +1,14 @@
+{"time":"2025-10-24T16:35:10.952048329Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T16:35:11.501726324Z","level":"INFO","msg":"stream: created new stream","id":"u40yk1on"}
+{"time":"2025-10-24T16:35:11.501843144Z","level":"INFO","msg":"handler: started","stream_id":"u40yk1on"}
+{"time":"2025-10-24T16:35:11.501939154Z","level":"INFO","msg":"stream: started","id":"u40yk1on"}
+{"time":"2025-10-24T16:35:11.502023224Z","level":"INFO","msg":"writer: started","stream_id":"u40yk1on"}
+{"time":"2025-10-24T16:35:11.502049484Z","level":"INFO","msg":"sender: started","stream_id":"u40yk1on"}
+{"time":"2025-10-24T16:35:11.993744088Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":37}
+{"time":"2025-10-24T16:35:12.187834444Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":7}
+{"time":"2025-10-24T16:36:26.576398809Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":2.634121022},{"desc":"uploading artifact run-u40yk1on-confusion_matrix_table","runtime_seconds":1.339932446}],"total_operations":2}}
+{"time":"2025-10-24T16:36:27.384753769Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T16:36:28.147481311Z","level":"INFO","msg":"stream: closing","id":"u40yk1on"}
+{"time":"2025-10-24T16:36:28.147509081Z","level":"INFO","msg":"handler: closed","stream_id":"u40yk1on"}
+{"time":"2025-10-24T16:36:28.147662521Z","level":"INFO","msg":"sender: closed","stream_id":"u40yk1on"}
+{"time":"2025-10-24T16:36:28.147676321Z","level":"INFO","msg":"stream: closed","id":"u40yk1on"}

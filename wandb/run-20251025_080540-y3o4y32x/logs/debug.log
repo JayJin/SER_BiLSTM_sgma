@@ -1,0 +1,26 @@
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_setup.py:_flush():81] Configure stats pid to 453348
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_setup.py:_flush():81] Loading settings from /root/.config/wandb/settings
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_setup.py:_flush():81] Loading settings from /workspace/SER_BiLSTM_sgma/wandb/settings
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /workspace/SER_BiLSTM_sgma/wandb/run-20251025_080540-y3o4y32x/logs/debug.log
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /workspace/SER_BiLSTM_sgma/wandb/run-20251025_080540-y3o4y32x/logs/debug-internal.log
+2025-10-25 08:05:40,802 INFO    MainThread:453348 [wandb_init.py:init():832] calling init triggers
+2025-10-25 08:05:40,803 INFO    MainThread:453348 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'model': {'version': 'v1.3', 'model_variant': 'hybrid_explainable_ser', 'input_dim': 39, 'hidden_dim': 256, 'num_lstm_layers': 2, 'num_attention_heads': 8, 'attention_dropout': 0.12, 'lstm_dropout': 0.26, 'fc_dropout': 0.35, 'num_classes': 6, 'shap_alpha': 0.91, 'feature_ranges': {'disgust': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'neutral': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'sad': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'angry': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'happy': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'fear': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}}}, 'training': {'batch_size': 32, 'num_epochs': 200, 'learning_rate': 0.00046, 'weight_decay': 5e-05, 'optimizer': 'adamw', 'scheduler': 'reduce_on_plateau', 'scheduler_patience': 10, 'scheduler_factor': 0.5, 'early_stopping': True, 'patience': 50, 'min_delta': 0.0001, 'loss_function': 'cross_entropy', 'use_class_weights': True, 'lambda_dist': 0.93, 'lambda_range': 0.0028, 'shap_interval': 100, 'background_samples': 32, 'random_seed': 42, 'device': 'cuda'}, 'data': {'feature_base_path': '/workspace/feature_exports/mfcc39new-global', 'real_path': '/workspace/feature_exports/mfcc39new-global/real', 'synthetic_path': '/workspace/feature_exports/mfcc39new-global/synthetic', 'shap_csv_path': '/workspace/SER_BiLSTM_sgma/shap_by_emotion.csv', 'test_config_path': '/workspace/SER_BiLSTM_sgma/configs/test_configs.json', 'temp_feature_path': '/workspace/SER_BiLSTM_sgma/temp_features', 'train_ratio': 0.8, 'val_ratio': 0.1, 'test_ratio': 0.1}, 'log': {'log_base_dir': '/workspace/SER_BiLSTM_sgma/logs', 'log_format': '[{epoch}/{max_epoch}]Epoch - Train loss: {train_loss:.4f} | Train f1: {train_f1:.4f} | Val loss: {val_loss:.4f} | Val f1: {val_f1:.4f} | Patience {patience}/{max_patience} | {best_model}', 'use_wandb': True, 'wandb_project': 'SER_BiLSTM_SHAP', 'wandb_entity': None, 'save_best_model': False, 'model_save_dir': '/workspace/SER_BiLSTM_sgma/checkpoints'}, '_wandb': {}}
+2025-10-25 08:05:40,803 INFO    MainThread:453348 [wandb_init.py:init():880] starting backend
+2025-10-25 08:05:41,010 INFO    MainThread:453348 [wandb_init.py:init():883] sending inform_init request
+2025-10-25 08:05:41,016 INFO    MainThread:453348 [wandb_init.py:init():891] backend started and connected
+2025-10-25 08:05:41,017 INFO    MainThread:453348 [wandb_init.py:init():961] updated telemetry
+2025-10-25 08:05:41,018 INFO    MainThread:453348 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-25 08:05:41,382 INFO    MainThread:453348 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-25 08:05:41,443 INFO    MainThread:453348 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-25 08:05:41,443 INFO    MainThread:453348 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-25 08:05:41,444 INFO    MainThread:453348 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-25 08:05:41,444 INFO    MainThread:453348 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-25 08:05:41,446 INFO    MainThread:453348 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-25 08:07:56,841 INFO    MainThread:453348 [wandb_run.py:_finish():2275] finishing run jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3/y3o4y32x
+2025-10-25 08:07:56,842 INFO    MainThread:453348 [wandb_run.py:_atexit_cleanup():2474] got exitcode: 0
+2025-10-25 08:07:56,842 INFO    MainThread:453348 [wandb_run.py:_restore():2456] restore
+2025-10-25 08:07:56,844 INFO    MainThread:453348 [wandb_run.py:_restore():2462] restore done
+2025-10-25 08:07:57,364 INFO    MainThread:453348 [wandb_run.py:_footer_sync_info():3872] logging synced files

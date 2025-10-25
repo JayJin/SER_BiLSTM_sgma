@@ -1,0 +1,19 @@
+nohup: ignoring input
+======================================================================
+Curriculum Learning - Memory & Shape Test
+======================================================================
+New Wandb Project: SER_BiLSTM_Curriculum_Test
+Started at: Sat Oct 25 12:44:49 UTC 2025
+======================================================================
+
+Test Configuration:
+  Total test cases: 13
+  O-cases: 200 epochs (full baseline)
+  E/R-cases: 10 epochs (quick validation)
+  Focus: Memory optimization & shape handling
+
+======================================================================
+[2025-10-25 12:44:49] Running: O-01 (Baseline:Original_only_RAVDESS)
+  Epochs: 200
+  Log: logs/curriculum_test/v1.3_test_O-01_20251025_124449.log
+======================================================================

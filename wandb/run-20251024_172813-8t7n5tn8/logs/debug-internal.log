@@ -1,0 +1,14 @@
+{"time":"2025-10-24T17:28:14.123849994Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:28:14.325596653Z","level":"INFO","msg":"stream: created new stream","id":"8t7n5tn8"}
+{"time":"2025-10-24T17:28:14.325705863Z","level":"INFO","msg":"handler: started","stream_id":"8t7n5tn8"}
+{"time":"2025-10-24T17:28:14.325773233Z","level":"INFO","msg":"stream: started","id":"8t7n5tn8"}
+{"time":"2025-10-24T17:28:14.325810153Z","level":"INFO","msg":"writer: started","stream_id":"8t7n5tn8"}
+{"time":"2025-10-24T17:28:14.325848483Z","level":"INFO","msg":"sender: started","stream_id":"8t7n5tn8"}
+{"time":"2025-10-24T17:28:14.649336918Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T17:28:14.733420557Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T17:30:13.512150378Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.95444757},{"desc":"uploading artifact run-8t7n5tn8-test_confusion_matrix_table","runtime_seconds":0.521626008},{"desc":"uploading media/table/test_confusion_matrix_table_88_39f683af5c2510d26f76.table.json","runtime_seconds":0.089586077,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T17:30:14.076404911Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T17:30:14.222088354Z","level":"INFO","msg":"stream: closing","id":"8t7n5tn8"}
+{"time":"2025-10-24T17:30:14.222112524Z","level":"INFO","msg":"handler: closed","stream_id":"8t7n5tn8"}
+{"time":"2025-10-24T17:30:14.222236815Z","level":"INFO","msg":"sender: closed","stream_id":"8t7n5tn8"}
+{"time":"2025-10-24T17:30:14.222264675Z","level":"INFO","msg":"stream: closed","id":"8t7n5tn8"}

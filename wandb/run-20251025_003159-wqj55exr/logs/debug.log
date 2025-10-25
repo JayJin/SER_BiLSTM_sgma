@@ -1,0 +1,111 @@
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_setup.py:_flush():81] Current SDK version is 0.22.2
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_setup.py:_flush():81] Configure stats pid to 327819
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_setup.py:_flush():81] Loading settings from /root/.config/wandb/settings
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_setup.py:_flush():81] Loading settings from /workspace/SER_BiLSTM_sgma/wandb/settings
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_setup.py:_flush():81] Loading settings from environment variables
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_init.py:setup_run_log_directory():705] Logging user logs to /workspace/SER_BiLSTM_sgma/wandb/run-20251025_003159-wqj55exr/logs/debug.log
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_init.py:setup_run_log_directory():706] Logging internal logs to /workspace/SER_BiLSTM_sgma/wandb/run-20251025_003159-wqj55exr/logs/debug-internal.log
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_init.py:init():832] calling init triggers
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_init.py:init():837] wandb.init called with sweep_config: {}
+config: {'model': {'version': 'v1.3', 'model_variant': 'hybrid_explainable_ser', 'input_dim': 39, 'hidden_dim': 256, 'num_lstm_layers': 2, 'num_attention_heads': 8, 'attention_dropout': 0.12, 'lstm_dropout': 0.26, 'fc_dropout': 0.35, 'num_classes': 6, 'shap_alpha': 0.91, 'feature_ranges': {'disgust': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'neutral': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'sad': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'angry': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'happy': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}, 'fear': {0: [-1.0, 1.0], 1: [-1.0, 1.0], 2: [-1.0, 1.0]}}}, 'training': {'batch_size': 32, 'num_epochs': 1, 'learning_rate': 0.00046, 'weight_decay': 5e-05, 'optimizer': 'adamw', 'scheduler': 'reduce_on_plateau', 'scheduler_patience': 10, 'scheduler_factor': 0.5, 'early_stopping': False, 'patience': 50, 'min_delta': 0.0001, 'loss_function': 'cross_entropy', 'use_class_weights': True, 'lambda_dist': 0.93, 'lambda_range': 0.0028, 'shap_interval': 100, 'background_samples': 32, 'random_seed': 42, 'device': 'cuda'}, 'data': {'feature_base_path': '/workspace/feature_exports/mfcc39new-global', 'real_path': '/workspace/feature_exports/mfcc39new-global/real', 'synthetic_path': '/workspace/feature_exports/mfcc39new-global/synthetic', 'shap_csv_path': '/workspace/SER_BiLSTM_sgma/shap_by_emotion.csv', 'test_config_path': '/workspace/SER_BiLSTM_sgma/configs/test_configs.json', 'temp_feature_path': '/workspace/SER_BiLSTM_sgma/temp_features', 'train_ratio': 0.8, 'val_ratio': 0.1, 'test_ratio': 0.1}, 'log': {'log_base_dir': '/workspace/SER_BiLSTM_sgma/logs', 'log_format': '[{epoch}/{max_epoch}]Epoch - Train loss: {train_loss:.4f} | Train f1: {train_f1:.4f} | Val loss: {val_loss:.4f} | Val f1: {val_f1:.4f} | Patience {patience}/{max_patience} | {best_model}', 'use_wandb': True, 'wandb_project': 'SER_BiLSTM_SHAP', 'wandb_entity': None, 'save_best_model': False, 'model_save_dir': '/workspace/SER_BiLSTM_sgma/checkpoints'}, '_wandb': {}}
+2025-10-25 00:31:59,409 INFO    MainThread:327819 [wandb_init.py:init():880] starting backend
+2025-10-25 00:31:59,616 INFO    MainThread:327819 [wandb_init.py:init():883] sending inform_init request
+2025-10-25 00:31:59,622 INFO    MainThread:327819 [wandb_init.py:init():891] backend started and connected
+2025-10-25 00:31:59,624 INFO    MainThread:327819 [wandb_init.py:init():961] updated telemetry
+2025-10-25 00:31:59,625 INFO    MainThread:327819 [wandb_init.py:init():985] communicating run to backend with 90.0 second timeout
+2025-10-25 00:31:59,964 INFO    MainThread:327819 [wandb_init.py:init():1036] starting run threads in backend
+2025-10-25 00:32:00,039 INFO    MainThread:327819 [wandb_run.py:_console_start():2509] atexit reg
+2025-10-25 00:32:00,039 INFO    MainThread:327819 [wandb_run.py:_redirect():2357] redirect: wrap_raw
+2025-10-25 00:32:00,039 INFO    MainThread:327819 [wandb_run.py:_redirect():2426] Wrapping output streams.
+2025-10-25 00:32:00,039 INFO    MainThread:327819 [wandb_run.py:_redirect():2449] Redirects installed.
+2025-10-25 00:32:00,043 INFO    MainThread:327819 [wandb_init.py:init():1076] run started, returning control to user process
+2025-10-25 00:34:10,234 INFO    MainThread:327819 [wandb_run.py:_finish():2275] finishing run jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/wqj55exr
+2025-10-25 00:34:10,234 INFO    MainThread:327819 [wandb_run.py:_atexit_cleanup():2474] got exitcode: 0
+2025-10-25 00:34:10,234 INFO    MainThread:327819 [wandb_run.py:_restore():2456] restore
+2025-10-25 00:34:10,234 INFO    MainThread:327819 [wandb_run.py:_restore():2462] restore done
+2025-10-25 00:34:10,760 INFO    MainThread:327819 [wandb_run.py:_restore():2456] restore
+2025-10-25 00:34:10,761 INFO    MainThread:327819 [wandb_run.py:_restore():2462] restore done
+2025-10-25 00:34:10,761 ERROR   MainThread:327819 [wandb_run.py:_atexit_cleanup():2495] Problem finishing run
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/main.py", line 187, in train_and_evaluate
+    scheduler.step(val_loss)
+  File "/workspace/SER_BiLSTM_sgma/utils/training_utils.py", line 320, in test
+    for batch in test_loader:
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 494, in __iter__
+    return self._get_iterator()
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 427, in _get_iterator
+    return _MultiProcessingDataLoaderIter(self)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/torch/utils/data/dataloader.py", line 1170, in __init__
+    w.start()
+  File "/usr/lib/python3.10/multiprocessing/process.py", line 121, in start
+    self._popen = self._Popen(self)
+  File "/usr/lib/python3.10/multiprocessing/context.py", line 224, in _Popen
+    return _default_context.get_context().Process._Popen(process_obj)
+  File "/usr/lib/python3.10/multiprocessing/context.py", line 281, in _Popen
+    return Popen(process_obj)
+  File "/usr/lib/python3.10/multiprocessing/popen_fork.py", line 16, in __init__
+    util._flush_std_streams()
+  File "/usr/lib/python3.10/multiprocessing/util.py", line 439, in _flush_std_streams
+    sys.stderr.flush()
+BrokenPipeError: [Errno 32] Broken pipe
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2486, in _atexit_cleanup
+    self._on_finish()
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2740, in _on_finish
+    wait_with_progress(
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/mailbox/wait_with_progress.py", line 23, in wait_with_progress
+    return wait_all_with_progress(
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/mailbox/wait_with_progress.py", line 77, in wait_all_with_progress
+    return asyncer.run(progress_loop_with_timeout)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 136, in run
+    return future.result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 458, in result
+    return self.__get_result()
+  File "/usr/lib/python3.10/concurrent/futures/_base.py", line 403, in __get_result
+    raise self._exception
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_manager.py", line 219, in _wrap
+    return await fn()
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/mailbox/wait_with_progress.py", line 65, in progress_loop_with_timeout
+    async with asyncio_compat.cancel_on_exit(display_progress()):
+  File "/usr/lib/python3.10/contextlib.py", line 206, in __aexit__
+    await anext(self.gen)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 257, in cancel_on_exit
+    async with open_task_group(race=True) as group:
+  File "/usr/lib/python3.10/contextlib.py", line 206, in __aexit__
+    await anext(self.gen)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 240, in open_task_group
+    await task_group._wait_all(race=race, timeout=exit_timeout)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 180, in _wait_all
+    raise exc
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2716, in _display_finish_stats
+    async with asyncio_compat.open_task_group() as task_group:
+  File "/usr/lib/python3.10/contextlib.py", line 206, in __aexit__
+    await anext(self.gen)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 240, in open_task_group
+    await task_group._wait_all(race=race, timeout=exit_timeout)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/asyncio_compat.py", line 180, in _wait_all
+    raise exc
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/wandb_run.py", line 2694, in loop_update_printer
+    progress_printer.update(
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/progress.py", line 113, in update
+    self._update_operation_stats(
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/progress.py", line 144, in _update_operation_stats
+    self._printer.display(line)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/printer.py", line 314, in display
+    self._display_fn_mapping(level)(text)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/errors/term.py", line 172, in termlog
+    _log(
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/errors/term.py", line 358, in _log
+    click.echo(string, file=sys.stderr, nl=newline)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/click/utils.py", line 321, in echo
+    file.write(out)  # type: ignore
+  File "/usr/lib/python3.10/contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/wandb/sdk/lib/console_capture.py", line 168, in write_with_callbacks
+    n = orig_write(s)
+BrokenPipeError: [Errno 32] Broken pipe
+2025-10-25 00:34:10,783 INFO    wandb-AsyncioManager-main:327819 [service_client.py:_forward_responses():80] Reached EOF.
+2025-10-25 00:34:10,783 INFO    wandb-AsyncioManager-main:327819 [mailbox.py:close():137] Closing mailbox, abandoning 1 handles.

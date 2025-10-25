@@ -1,0 +1,12 @@
+{"time":"2025-10-24T23:29:51.323650696Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T23:29:51.53640932Z","level":"INFO","msg":"stream: created new stream","id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:51.5365154Z","level":"INFO","msg":"handler: started","stream_id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:51.53665843Z","level":"INFO","msg":"stream: started","id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:51.53672914Z","level":"INFO","msg":"writer: started","stream_id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:51.53673559Z","level":"INFO","msg":"sender: started","stream_id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:52.024231811Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.32386341},{"desc":"uploading wandb-metadata.json","runtime_seconds":0.219448469,"progress":"1015B/1015B"},{"desc":"uploading requirements.txt","runtime_seconds":0.164588241,"progress":"1.2KB/1.2KB"}],"total_operations":3}}
+{"time":"2025-10-24T23:29:52.375082759Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T23:29:52.486715445Z","level":"INFO","msg":"stream: closing","id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:52.486736595Z","level":"INFO","msg":"handler: closed","stream_id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:52.486818085Z","level":"INFO","msg":"sender: closed","stream_id":"9xoxhojg"}
+{"time":"2025-10-24T23:29:52.486828725Z","level":"INFO","msg":"stream: closed","id":"9xoxhojg"}

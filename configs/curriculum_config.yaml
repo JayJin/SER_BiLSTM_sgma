@@ -1,0 +1,161 @@
+# Curriculum Learning + Instance Weighting Configuration
+
+# ============================================================================
+# Phase 1: Similarity Scoring
+# ============================================================================
+similarity:
+  # Number of nearest neighbors for averaging similarity
+  k_neighbors: 5
+  
+  # Similarity metric: 'cosine' or 'euclidean'
+  metric: "cosine"
+  
+  # Baseline model path (trained on original data only)
+  baseline_model_path: null  # Set this to the path of O-01 trained model
+  
+  # Output path for computed scores
+  scores_output_path: "data/similarity_scores/scores_v1.3.csv"
+
+
+# ============================================================================
+# Phase 2: Curriculum Learning
+# ============================================================================
+curriculum:
+  # Enable curriculum learning
+  enabled: true
+  
+  # Number of shards to split synthetic data into
+  # Higher value = finer-grained curriculum
+  num_shards: 20
+  
+  # Curriculum schedule
+  # Define which shards are active at each epoch range
+  # Shard 0 = highest similarity (easiest)
+  # Shard N-1 = lowest similarity (hardest)
+  schedule:
+    # Stage 1: Original data only (warm-up)
+    - epoch_range: [1, 20]
+      active_shards: []  # Empty = no synthetic data
+      description: "Warm-up with original data only"
+    
+    # Stage 2: Add easiest 25% of synthetic data
+    - epoch_range: [21, 40]
+      active_shards: [0, 1, 2, 3, 4]
+      description: "Add easiest 25% synthetic data (shards 0-4)"
+    
+    # Stage 3: Add easiest 50% of synthetic data
+    - epoch_range: [41, 60]
+      active_shards: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+      description: "Add easiest 50% synthetic data (shards 0-9)"
+    
+    # Stage 4: Add easiest 75% of synthetic data
+    - epoch_range: [61, 80]
+      active_shards: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+      description: "Add easiest 75% synthetic data (shards 0-14)"
+    
+    # Stage 5: All synthetic data
+    - epoch_range: [81, 200]
+      active_shards: "all"  # Special keyword for all shards
+      description: "All synthetic data included"
+  
+  # Alternative: Linear schedule (uncomment to use)
+  # This will linearly increase the number of active shards over epochs
+  # linear_schedule:
+  #   enabled: false
+  #   start_epoch: 1
+  #   end_epoch: 100
+  #   warmup_epochs: 20  # Use original only for first N epochs
+
+
+# ============================================================================
+# Phase 3: Instance Weighting
+# ============================================================================
+instance_weighting:
+  # Enable instance-level weighting based on similarity scores
+  enabled: true
+  
+  # Temperature scaling for smoothing weights
+  # Higher temperature -> more uniform weights
+  # Lower temperature -> more emphasis on high-similarity samples
+  # temperature = 1.0 means no scaling
+  temperature: 1.0
+  
+  # Maximum weight clipping value
+  # Prevents a few samples from dominating the loss
+  # clip_max = 2.0 means weights are clipped to [0, 2.0]
+  clip_max: 2.0
+  
+  # Minimum weight threshold (optional)
+  # Samples with weight below this are excluded (hard selection)
+  # Set to null to disable hard selection
+  min_weight_threshold: null  # e.g., 0.3
+  
+  # Weight normalization strategy
+  # - 'none': No normalization
+  # - 'batch': Normalize within each batch
+  # - 'global': Normalize across entire dataset
+  normalization: "none"
+
+
+# ============================================================================
+# Phase 4: Preprocessing
+# ============================================================================
+preprocessing:
+  # Low-pass filter for synthetic audio
+  # Helps remove high-frequency artifacts that models might exploit
+  low_pass_filter:
+    # Enable low-pass filtering
+    enabled: false
+    
+    # Cutoff frequency in Hz
+    # Frequencies above this will be attenuated
+    cutoff_freq: 4000
+    
+    # Filter order (higher = sharper cutoff)
+    order: 5
+    
+    # Apply only to synthetic data
+    apply_to_synthetic_only: true
+  
+  # Additional augmentation for synthetic data
+  augmentation:
+    enabled: false
+    # Add noise, time stretching, etc.
+    noise_injection:
+      enabled: false
+      snr_db: 20
+
+
+# ============================================================================
+# Logging and Monitoring
+# ============================================================================
+logging:
+  # Log curriculum state changes
+  log_curriculum_changes: true
+  
+  # Log weight statistics every N batches
+  log_weight_stats_every: 100
+  
+  # Log shard-level metrics (average loss per shard)
+  log_shard_metrics: true
+  
+  # Visualizations
+  save_weight_distribution: true
+  save_curriculum_progress: true
+
+
+# ============================================================================
+# Experimental Settings
+# ============================================================================
+experimental:
+  # Use emotion-specific curriculum
+  # Different curriculum schedules for different emotions
+  emotion_specific_curriculum: false
+  
+  # Use adaptive curriculum based on validation loss
+  # Automatically adjust schedule if val loss plateaus
+  adaptive_curriculum: false
+  
+  # Dynamic weight adjustment
+  # Adjust instance weights based on training dynamics
+  dynamic_weighting: false

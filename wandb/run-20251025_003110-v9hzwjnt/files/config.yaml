@@ -1,0 +1,205 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            drxnbx9ugixeqwzhzxnazd7ltv39pqt1:
+                args:
+                    - --test_case
+                    - O-01
+                    - --version
+                    - v1.2
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 24
+                cpu_count_logical: 48
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "21474836480"
+                        used: "4772044800"
+                email: jvidorca@gmail.com
+                executable: /workspace/SER_BiLSTM_sgma/venv/bin/python
+                gpu: NVIDIA GeForce RTX 4090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-45819b2b-3135-7ef5-77dd-582be88fd5da
+                host: a04c1765b6e1
+                memory:
+                    total: "270107082752"
+                os: Linux-6.5.0-35-generic-x86_64-with-glibc2.35
+                program: /workspace/SER_BiLSTM_sgma/main.py
+                python: CPython 3.10.12
+                root: /workspace/SER_BiLSTM_sgma
+                startedAt: "2025-10-25T00:31:10.440807Z"
+                writerId: drxnbx9ugixeqwzhzxnazd7ltv39pqt1
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 15
+                - 16
+                - 61
+            "4": 3.10.12
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": linux-x86_64
+        visualize:
+            test_confusion_matrix:
+                panel_config:
+                    fieldSettings:
+                        Actual: Actual
+                        Predicted: Predicted
+                        nPredictions: nPredictions
+                    panelDefId: wandb/confusion_matrix/v1
+                    stringSettings:
+                        title: Confusion Matrix Curve
+                    transform:
+                        name: tableWithLeafColNames
+                    userQuery:
+                        queryFields:
+                            - args:
+                                - name: runSets
+                                  value: ${runSets}
+                              fields:
+                                - fields: []
+                                  name: id
+                                - fields: []
+                                  name: name
+                                - fields: []
+                                  name: _defaultColorIndex
+                                - args:
+                                    - name: tableKey
+                                      value: test_confusion_matrix_table
+                                  fields: []
+                                  name: summaryTable
+                              name: runSets
+                panel_type: Vega2
+data:
+    value:
+        feature_base_path: /workspace/feature_exports/mfcc39new-global
+        real_path: /workspace/feature_exports/mfcc39new-global/real
+        shap_csv_path: /workspace/SER_BiLSTM_sgma/shap_by_emotion.csv
+        synthetic_path: /workspace/feature_exports/mfcc39new-global/synthetic
+        temp_feature_path: /workspace/SER_BiLSTM_sgma/temp_features
+        test_config_path: /workspace/SER_BiLSTM_sgma/configs/test_configs.json
+        test_ratio: 0.1
+        train_ratio: 0.8
+        val_ratio: 0.1
+log:
+    value:
+        log_base_dir: /workspace/SER_BiLSTM_sgma/logs
+        log_format: '[{epoch}/{max_epoch}]Epoch - Train loss: {train_loss:.4f} | Train f1: {train_f1:.4f} | Val loss: {val_loss:.4f} | Val f1: {val_f1:.4f} | Patience {patience}/{max_patience} | {best_model}'
+        model_save_dir: /workspace/SER_BiLSTM_sgma/checkpoints
+        save_best_model: false
+        use_wandb: true
+        wandb_entity: null
+        wandb_project: SER_BiLSTM_SHAP
+model:
+    value:
+        attention_dropout: 0.12
+        fc_dropout: 0.35
+        feature_ranges:
+            angry:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            disgust:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            fear:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            happy:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            neutral:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            sad:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+        hidden_dim: 256
+        input_dim: 39
+        lstm_dropout: 0.26
+        model_variant: hybrid_explainable_ser
+        num_attention_heads: 8
+        num_classes: 6
+        num_lstm_layers: 2
+        shap_alpha: 0.91
+        version: v1.2
+training:
+    value:
+        background_samples: 32
+        batch_size: 32
+        device: cuda
+        early_stopping: true
+        lambda_dist: 0
+        lambda_range: 0.0028
+        learning_rate: 0.00046
+        loss_function: cross_entropy
+        min_delta: 0.0001
+        num_epochs: 200
+        optimizer: adamw
+        patience: 50
+        random_seed: 42
+        scheduler: reduce_on_plateau
+        scheduler_factor: 0.5
+        scheduler_patience: 10
+        shap_interval: 0
+        use_class_weights: true
+        weight_decay: 5e-05

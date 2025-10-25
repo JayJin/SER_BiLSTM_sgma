@@ -1,0 +1,65 @@
+nohup: ignoring input
+========================================
+Rerunning Failed Cases with Memory Optimization
+Started at: Sat Oct 25 08:30:40 UTC 2025
+Total cases: 21
+========================================
+
+[2025-10-25 08:30:40] Running E-04 (v1.3)...
+  ✓ E-04 completed successfully
+  Progress: 1 completed, 0 failed, 20 remaining
+
+[2025-10-25 08:50:18] Running E-05 (v1.3)...
+  ✓ E-05 completed successfully
+  Progress: 2 completed, 0 failed, 19 remaining
+
+[2025-10-25 09:10:20] Running E-06 (v1.3)...
+  ✓ E-06 completed successfully
+  Progress: 3 completed, 0 failed, 18 remaining
+
+[2025-10-25 09:30:50] Running E-09 (v1.3)...
+  ✗ E-09 FAILED (exit code 1)
+    Last 20 lines of log:
+    wandb:   val_loss 7.23336
+    wandb: 
+    wandb: 🚀 View run hybrid_explainable_ser_v1.3_E-09 at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3/runs/5hck8hs1
+    wandb: ⭐️ View project at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP_v1.3
+    wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+    wandb: Find logs at: ./wandb/run-20251025_093053-5hck8hs1/logs
+    Traceback (most recent call last):
+      File "/workspace/SER_BiLSTM_sgma/main.py", line 365, in <module>
+        main(args.test_case, args.version, args.model_variant)
+      File "/workspace/SER_BiLSTM_sgma/main.py", line 313, in main
+        test_results = train_and_evaluate(
+      File "/workspace/SER_BiLSTM_sgma/main.py", line 228, in train_and_evaluate
+        test_results = test(model, test_loader, device, config, shap_loader=shap_loader)
+      File "/workspace/SER_BiLSTM_sgma/utils/training_utils.py", line 347, in test
+        report = classification_report(all_labels, all_preds,
+      File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+        return func(*args, **kwargs)
+      File "/workspace/SER_BiLSTM_sgma/venv/lib/python3.10/site-packages/sklearn/metrics/_classification.py", line 2970, in classification_report
+        raise ValueError(
+    ValueError: Number of classes, 5, does not match size of target_names, 6. Try specifying the labels parameter
+  Progress: 3 completed, 1 failed, 17 remaining
+
+[2025-10-25 09:45:53] Running E-10 (v1.3)...
+  ✓ E-10 completed successfully
+  Progress: 4 completed, 1 failed, 16 remaining
+
+[2025-10-25 10:06:38] Running E-11 (v1.3)...
+  ✓ E-11 completed successfully
+  Progress: 5 completed, 1 failed, 15 remaining
+
+[2025-10-25 10:25:22] Running E-12 (v1.3)...
+  ✓ E-12 completed successfully
+  Progress: 6 completed, 1 failed, 14 remaining
+
+[2025-10-25 10:44:40] Running E-16 (v1.3)...
+  ✓ E-16 completed successfully
+  Progress: 7 completed, 1 failed, 13 remaining
+
+[2025-10-25 11:07:11] Running E-17 (v1.3)...
+  ✓ E-17 completed successfully
+  Progress: 8 completed, 1 failed, 12 remaining
+
+[2025-10-25 11:26:42] Running E-18 (v1.3)...

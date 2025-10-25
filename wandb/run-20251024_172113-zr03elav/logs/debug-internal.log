@@ -1,0 +1,14 @@
+{"time":"2025-10-24T17:21:13.253481Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:21:13.454755468Z","level":"INFO","msg":"stream: created new stream","id":"zr03elav"}
+{"time":"2025-10-24T17:21:13.454856558Z","level":"INFO","msg":"handler: started","stream_id":"zr03elav"}
+{"time":"2025-10-24T17:21:13.454981538Z","level":"INFO","msg":"stream: started","id":"zr03elav"}
+{"time":"2025-10-24T17:21:13.455018208Z","level":"INFO","msg":"writer: started","stream_id":"zr03elav"}
+{"time":"2025-10-24T17:21:13.455033988Z","level":"INFO","msg":"sender: started","stream_id":"zr03elav"}
+{"time":"2025-10-24T17:21:13.83560846Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T17:21:13.872927607Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T17:25:57.961951279Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.925425336},{"desc":"uploading artifact run-zr03elav-test_confusion_matrix_table","runtime_seconds":0.51600677},{"desc":"uploading media/table/test_confusion_matrix_table_125_f7769ef01e3cf0dee2ed.table.json","runtime_seconds":0.088400396,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T17:25:58.628165358Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T17:25:58.764628047Z","level":"INFO","msg":"stream: closing","id":"zr03elav"}
+{"time":"2025-10-24T17:25:58.764643567Z","level":"INFO","msg":"handler: closed","stream_id":"zr03elav"}
+{"time":"2025-10-24T17:25:58.764707067Z","level":"INFO","msg":"sender: closed","stream_id":"zr03elav"}
+{"time":"2025-10-24T17:25:58.764720687Z","level":"INFO","msg":"stream: closed","id":"zr03elav"}

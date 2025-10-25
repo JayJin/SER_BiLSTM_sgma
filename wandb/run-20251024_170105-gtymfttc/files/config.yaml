@@ -1,0 +1,218 @@
+_wandb:
+    value:
+        cli_version: 0.22.2
+        e:
+            nvkw9t9mgev766szvpw4k7f6irsbfac7:
+                args:
+                    - --attention_dropout=0.14205699224856858
+                    - --batch_size=128
+                    - --fc_dropout=0.5520912611028503
+                    - --hidden_dim=512
+                    - --lambda_dist=0.01816708825004197
+                    - --lambda_range=0.006538212784723873
+                    - --learning_rate=0.0003405467005167165
+                    - --lstm_dropout=0.33964621431013964
+                    - --num_attention_heads=8
+                    - --num_lstm_layers=1
+                    - --optimizer=adamw
+                    - --scheduler=cosine
+                    - --shap_alpha=0.8678460538516419
+                    - --test_case=O-01
+                    - --version=v1.3
+                    - --weight_decay=1.858131674798823e-05
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 24
+                cpu_count_logical: 48
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "21474836480"
+                        used: "4770803712"
+                email: jvidorca@gmail.com
+                executable: /workspace/SER_BiLSTM_sgma/venv/bin/python
+                gpu: NVIDIA GeForce RTX 4090
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 16384
+                      memoryTotal: "25757220864"
+                      name: NVIDIA GeForce RTX 4090
+                      uuid: GPU-45819b2b-3135-7ef5-77dd-582be88fd5da
+                host: a04c1765b6e1
+                memory:
+                    total: "270107082752"
+                os: Linux-6.5.0-35-generic-x86_64-with-glibc2.35
+                program: /workspace/SER_BiLSTM_sgma/main.py
+                python: CPython 3.10.12
+                root: /workspace/SER_BiLSTM_sgma
+                startedAt: "2025-10-24T17:01:05.823219Z"
+                writerId: nvkw9t9mgev766szvpw4k7f6irsbfac7
+        m: []
+        python_version: 3.10.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 53
+            "2":
+                - 1
+                - 5
+                - 53
+            "3":
+                - 2
+                - 13
+                - 14
+                - 15
+                - 16
+            "4": 3.10.12
+            "5": 0.22.2
+            "12": 0.22.2
+            "13": linux-x86_64
+attention_dropout:
+    value: 0.14205699224856858
+batch_size:
+    value: 128
+data:
+    value:
+        feature_base_path: /workspace/feature_exports/mfcc39new-global
+        real_path: /workspace/feature_exports/mfcc39new-global/real
+        shap_csv_path: /workspace/SER_BiLSTM_sgma/shap_by_emotion.csv
+        synthetic_path: /workspace/feature_exports/mfcc39new-global/synthetic
+        temp_feature_path: /workspace/SER_BiLSTM_sgma/temp_features
+        test_config_path: /workspace/SER_BiLSTM_sgma/configs/test_configs.json
+        test_ratio: 0.1
+        train_ratio: 0.8
+        val_ratio: 0.1
+fc_dropout:
+    value: 0.5520912611028503
+hidden_dim:
+    value: 512
+lambda_dist:
+    value: 0.01816708825004197
+lambda_range:
+    value: 0.006538212784723873
+learning_rate:
+    value: 0.0003405467005167165
+log:
+    value:
+        log_base_dir: /workspace/SER_BiLSTM_sgma/logs
+        log_format: '[{epoch}/{max_epoch}]Epoch - Train loss: {train_loss:.4f} | Train f1: {train_f1:.4f} | Val loss: {val_loss:.4f} | Val f1: {val_f1:.4f} | Patience {patience}/{max_patience} | {best_model}'
+        model_save_dir: /workspace/SER_BiLSTM_sgma/checkpoints
+        save_best_model: false
+        use_wandb: true
+        wandb_entity: null
+        wandb_project: SER_BiLSTM_SHAP
+lstm_dropout:
+    value: 0.33964621431013964
+model:
+    value:
+        attention_dropout: 0.14205699224856858
+        fc_dropout: 0.5520912611028503
+        feature_ranges:
+            angry:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            disgust:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            fear:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            happy:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            neutral:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+            sad:
+                "0":
+                    - -1
+                    - 1
+                "1":
+                    - -1
+                    - 1
+                "2":
+                    - -1
+                    - 1
+        hidden_dim: 512
+        input_dim: 39
+        lstm_dropout: 0.33964621431013964
+        model_variant: hybrid_explainable_ser
+        num_attention_heads: 8
+        num_classes: 6
+        num_lstm_layers: 1
+        shap_alpha: 0.8678460538516419
+        version: v1.3
+num_attention_heads:
+    value: 8
+num_lstm_layers:
+    value: 1
+optimizer:
+    value: adamw
+scheduler:
+    value: cosine
+shap_alpha:
+    value: 0.8678460538516419
+test_case:
+    value: O-01
+training:
+    value:
+        background_samples: 32
+        batch_size: 128
+        device: cuda
+        early_stopping: true
+        lambda_dist: 0.01816708825004197
+        lambda_range: 0.006538212784723873
+        learning_rate: 0.0003405467005167165
+        loss_function: cross_entropy
+        min_delta: 0.0001
+        num_epochs: 200
+        optimizer: adamw
+        patience: 50
+        random_seed: 42
+        scheduler: cosine
+        scheduler_factor: 0.5
+        scheduler_patience: 10
+        shap_interval: 100
+        use_class_weights: true
+        weight_decay: 1.858131674798823e-05
+version:
+    value: v1.3
+weight_decay:
+    value: 1.858131674798823e-05

@@ -1,0 +1,6 @@
+SWEEP_ID=jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/b30towi4
+PID=180243
+COUNT=50
+LOG_FILE=logs/sweep_runs/sweep_20251024_171253.log
+STARTED=Fri Oct 24 17:12:53 UTC 2025
+STATUS=RUNNING

@@ -1,0 +1,14 @@
+{"time":"2025-10-25T12:46:26.727345704Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T12:46:26.965605266Z","level":"INFO","msg":"stream: created new stream","id":"llnxhodi"}
+{"time":"2025-10-25T12:46:26.965699636Z","level":"INFO","msg":"handler: started","stream_id":"llnxhodi"}
+{"time":"2025-10-25T12:46:26.965800736Z","level":"INFO","msg":"stream: started","id":"llnxhodi"}
+{"time":"2025-10-25T12:46:26.965824666Z","level":"INFO","msg":"writer: started","stream_id":"llnxhodi"}
+{"time":"2025-10-25T12:46:26.965856666Z","level":"INFO","msg":"sender: started","stream_id":"llnxhodi"}
+{"time":"2025-10-25T12:46:27.193408497Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T12:46:27.257539962Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T12:48:43.399336024Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.86609257},{"desc":"uploading artifact run-llnxhodi-test_confusion_matrix_table","runtime_seconds":0.501071289},{"desc":"uploading media/table/test_confusion_matrix_table_69_2a42b47ff8b0dbe9547f.table.json","runtime_seconds":0.084842251,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T12:48:43.884432764Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T12:48:43.992656134Z","level":"INFO","msg":"stream: closing","id":"llnxhodi"}
+{"time":"2025-10-25T12:48:43.992672894Z","level":"INFO","msg":"handler: closed","stream_id":"llnxhodi"}
+{"time":"2025-10-25T12:48:43.992735294Z","level":"INFO","msg":"sender: closed","stream_id":"llnxhodi"}
+{"time":"2025-10-25T12:48:43.992752634Z","level":"INFO","msg":"stream: closed","id":"llnxhodi"}

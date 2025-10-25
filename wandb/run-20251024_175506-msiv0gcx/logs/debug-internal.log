@@ -1,0 +1,14 @@
+{"time":"2025-10-24T17:55:06.691203838Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:55:06.904494076Z","level":"INFO","msg":"stream: created new stream","id":"msiv0gcx"}
+{"time":"2025-10-24T17:55:06.904568666Z","level":"INFO","msg":"handler: started","stream_id":"msiv0gcx"}
+{"time":"2025-10-24T17:55:06.904767996Z","level":"INFO","msg":"stream: started","id":"msiv0gcx"}
+{"time":"2025-10-24T17:55:06.904832806Z","level":"INFO","msg":"writer: started","stream_id":"msiv0gcx"}
+{"time":"2025-10-24T17:55:06.904856766Z","level":"INFO","msg":"sender: started","stream_id":"msiv0gcx"}
+{"time":"2025-10-24T17:55:07.187961871Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T17:55:07.245184775Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T17:56:49.68635088Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.862449128},{"desc":"uploading artifact run-msiv0gcx-test_confusion_matrix_table","runtime_seconds":0.478860021},{"desc":"uploading media/table/test_confusion_matrix_table_75_0ca7f460d6eb225ef4ca.table.json","runtime_seconds":0.085862236,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T17:56:50.195295055Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T17:56:50.364128363Z","level":"INFO","msg":"stream: closing","id":"msiv0gcx"}
+{"time":"2025-10-24T17:56:50.364154623Z","level":"INFO","msg":"handler: closed","stream_id":"msiv0gcx"}
+{"time":"2025-10-24T17:56:50.364257173Z","level":"INFO","msg":"sender: closed","stream_id":"msiv0gcx"}
+{"time":"2025-10-24T17:56:50.364280603Z","level":"INFO","msg":"stream: closed","id":"msiv0gcx"}

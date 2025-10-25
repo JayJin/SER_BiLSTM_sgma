@@ -1,0 +1,14 @@
+{"time":"2025-10-25T12:38:24.660951761Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T12:38:24.859841521Z","level":"INFO","msg":"stream: created new stream","id":"jm3jpb6r"}
+{"time":"2025-10-25T12:38:24.859942751Z","level":"INFO","msg":"handler: started","stream_id":"jm3jpb6r"}
+{"time":"2025-10-25T12:38:24.860083871Z","level":"INFO","msg":"stream: started","id":"jm3jpb6r"}
+{"time":"2025-10-25T12:38:24.860152752Z","level":"INFO","msg":"writer: started","stream_id":"jm3jpb6r"}
+{"time":"2025-10-25T12:38:24.860179972Z","level":"INFO","msg":"sender: started","stream_id":"jm3jpb6r"}
+{"time":"2025-10-25T12:38:25.090034546Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T12:38:25.222722966Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T12:40:59.612489706Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.866113587},{"desc":"uploading artifact run-jm3jpb6r-test_confusion_matrix_table","runtime_seconds":0.506110488},{"desc":"uploading media/table/test_confusion_matrix_table_77_d7ee1b5f0a5966286504.table.json","runtime_seconds":0.088880728,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-25T12:41:00.186055516Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T12:41:00.370020754Z","level":"INFO","msg":"stream: closing","id":"jm3jpb6r"}
+{"time":"2025-10-25T12:41:00.370040964Z","level":"INFO","msg":"handler: closed","stream_id":"jm3jpb6r"}
+{"time":"2025-10-25T12:41:00.370160554Z","level":"INFO","msg":"sender: closed","stream_id":"jm3jpb6r"}
+{"time":"2025-10-25T12:41:00.370180614Z","level":"INFO","msg":"stream: closed","id":"jm3jpb6r"}

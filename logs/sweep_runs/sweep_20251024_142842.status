@@ -1,0 +1,6 @@
+SWEEP_ID=jvidorca-sungkyunkwan-university/SER_BiLSTM_SHAP/abc123xyz
+PID=18203
+COUNT=50
+LOG_FILE=logs/sweep_runs/sweep_20251024_142842.log
+STARTED=Fri Oct 24 14:28:42 UTC 2025
+STATUS=RUNNING

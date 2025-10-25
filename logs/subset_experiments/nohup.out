@@ -1,0 +1,77 @@
+nohup: ignoring input
+[0;32m================================================================================================[0m
+[0;32mStarting All Subset Experiments (Background Mode)[0m
+[0;32m================================================================================================[0m
+Start time: Sat Oct 25 00:50:53 UTC 2025
+Log directory: /workspace/SER_BiLSTM_sgma/logs/subset_experiments
+Main log: /workspace/SER_BiLSTM_sgma/logs/subset_experiments/run_all_20251025_005053.log
+PID file: /workspace/SER_BiLSTM_sgma/logs/subset_experiments/subset_experiments.pid
+
+[2025-10-25 00:50:54] ========== EXPERIMENT STARTED ==========
+[2025-10-25 00:50:54] Starting baseline experiments...
+[0;34mProcessing baseline: 3 test cases[0m
+[2025-10-25 00:50:54] [baseline] Running O-01 with v1.0 (1/3)...
+[0;32m✓[0m O-01 v1.0 completed
+[2025-10-25 00:53:11] [baseline] ✓ O-01 v1.0 completed
+[2025-10-25 00:53:11] [baseline] Running O-01 with v1.1 (1/3)...
+[0;32m✓[0m O-01 v1.1 completed
+[2025-10-25 00:55:57] [baseline] ✓ O-01 v1.1 completed
+[2025-10-25 00:55:57] [baseline] Running O-01 with v1.2 (1/3)...
+[0;32m✓[0m O-01 v1.2 completed
+[2025-10-25 00:58:32] [baseline] ✓ O-01 v1.2 completed
+[2025-10-25 00:58:32] [baseline] Running O-01 with v1.3 (1/3)...
+[0;32m✓[0m O-01 v1.3 completed
+[2025-10-25 01:01:35] [baseline] ✓ O-01 v1.3 completed
+[2025-10-25 01:01:35] [baseline] Running O-04 with v1.0 (2/3)...
+[0;32m✓[0m O-04 v1.0 completed
+[2025-10-25 01:03:48] [baseline] ✓ O-04 v1.0 completed
+[2025-10-25 01:03:48] [baseline] Running O-04 with v1.1 (2/3)...
+[0;32m✓[0m O-04 v1.1 completed
+[2025-10-25 01:06:04] [baseline] ✓ O-04 v1.1 completed
+[2025-10-25 01:06:04] [baseline] Running O-04 with v1.2 (2/3)...
+[0;32m✓[0m O-04 v1.2 completed
+[2025-10-25 01:08:19] [baseline] ✓ O-04 v1.2 completed
+[2025-10-25 01:08:19] [baseline] Running O-04 with v1.3 (2/3)...
+[0;32m✓[0m O-04 v1.3 completed
+[2025-10-25 01:10:33] [baseline] ✓ O-04 v1.3 completed
+[2025-10-25 01:10:33] [baseline] Running O-05 with v1.0 (3/3)...
+[0;32m✓[0m O-05 v1.0 completed
+[2025-10-25 01:12:36] [baseline] ✓ O-05 v1.0 completed
+[2025-10-25 01:12:36] [baseline] Running O-05 with v1.1 (3/3)...
+[0;32m✓[0m O-05 v1.1 completed
+[2025-10-25 01:14:41] [baseline] ✓ O-05 v1.1 completed
+[2025-10-25 01:14:41] [baseline] Running O-05 with v1.2 (3/3)...
+[0;32m✓[0m O-05 v1.2 completed
+[2025-10-25 01:16:52] [baseline] ✓ O-05 v1.2 completed
+[2025-10-25 01:16:52] [baseline] Running O-05 with v1.3 (3/3)...
+[0;32m✓[0m O-05 v1.3 completed
+[2025-10-25 01:19:04] [baseline] ✓ O-05 v1.3 completed
+[2025-10-25 01:19:04] Completed baseline experiments.
+
+[2025-10-25 01:19:04] Starting emodb experiments...
+[0;34mProcessing emodb: 72 test cases[0m
+[2025-10-25 01:19:04] [emodb] Running E-01 with v1.0 (1/72)...
+[0;32m✓[0m E-01 v1.0 completed
+[2025-10-25 01:24:54] [emodb] ✓ E-01 v1.0 completed
+[2025-10-25 01:24:54] [emodb] Running E-01 with v1.1 (1/72)...
+[0;32m✓[0m E-01 v1.1 completed
+[2025-10-25 01:30:38] [emodb] ✓ E-01 v1.1 completed
+[2025-10-25 01:30:38] [emodb] Running E-01 with v1.2 (1/72)...
+[0;32m✓[0m E-01 v1.2 completed
+[2025-10-25 01:37:08] [emodb] ✓ E-01 v1.2 completed
+[2025-10-25 01:37:08] [emodb] Running E-01 with v1.3 (1/72)...
+[0;32m✓[0m E-01 v1.3 completed
+[2025-10-25 01:43:34] [emodb] ✓ E-01 v1.3 completed
+[2025-10-25 01:43:34] [emodb] Running E-02 with v1.0 (2/72)...
+[0;32m✓[0m E-02 v1.0 completed
+[2025-10-25 01:51:33] [emodb] ✓ E-02 v1.0 completed
+[2025-10-25 01:51:33] [emodb] Running E-02 with v1.1 (2/72)...
+[0;32m✓[0m E-02 v1.1 completed
+[2025-10-25 01:59:33] [emodb] ✓ E-02 v1.1 completed
+[2025-10-25 01:59:33] [emodb] Running E-02 with v1.2 (2/72)...
+[0;32m✓[0m E-02 v1.2 completed
+[2025-10-25 02:08:31] [emodb] ✓ E-02 v1.2 completed
+[2025-10-25 02:08:31] [emodb] Running E-02 with v1.3 (2/72)...
+[0;32m✓[0m E-02 v1.3 completed
+[2025-10-25 02:17:25] [emodb] ✓ E-02 v1.3 completed
+[2025-10-25 02:17:25] [emodb] Running E-03 with v1.0 (3/72)...

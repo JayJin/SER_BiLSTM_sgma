@@ -1,0 +1,14 @@
+{"time":"2025-10-24T14:31:29.878161469Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:31:30.096946304Z","level":"INFO","msg":"stream: created new stream","id":"c405scpq"}
+{"time":"2025-10-24T14:31:30.097025864Z","level":"INFO","msg":"handler: started","stream_id":"c405scpq"}
+{"time":"2025-10-24T14:31:30.097184634Z","level":"INFO","msg":"stream: started","id":"c405scpq"}
+{"time":"2025-10-24T14:31:30.097212664Z","level":"INFO","msg":"writer: started","stream_id":"c405scpq"}
+{"time":"2025-10-24T14:31:30.097229184Z","level":"INFO","msg":"sender: started","stream_id":"c405scpq"}
+{"time":"2025-10-24T14:31:30.378554475Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T14:31:30.390887196Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T14:34:32.496158818Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"uploading artifact run-c405scpq-confusion_matrix_table","runtime_seconds":1.112318139},{"desc":"updating run metadata","runtime_seconds":0.00148985}],"total_operations":2}}
+{"time":"2025-10-24T14:34:33.340842309Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:34:33.687773234Z","level":"INFO","msg":"stream: closing","id":"c405scpq"}
+{"time":"2025-10-24T14:34:33.687791844Z","level":"INFO","msg":"handler: closed","stream_id":"c405scpq"}
+{"time":"2025-10-24T14:34:33.687890764Z","level":"INFO","msg":"sender: closed","stream_id":"c405scpq"}
+{"time":"2025-10-24T14:34:33.687900494Z","level":"INFO","msg":"stream: closed","id":"c405scpq"}

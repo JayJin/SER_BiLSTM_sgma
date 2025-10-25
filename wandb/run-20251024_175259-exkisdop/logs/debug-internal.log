@@ -1,0 +1,14 @@
+{"time":"2025-10-24T17:52:59.661742471Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:52:59.873709546Z","level":"INFO","msg":"stream: created new stream","id":"exkisdop"}
+{"time":"2025-10-24T17:52:59.873807606Z","level":"INFO","msg":"handler: started","stream_id":"exkisdop"}
+{"time":"2025-10-24T17:52:59.873859136Z","level":"INFO","msg":"stream: started","id":"exkisdop"}
+{"time":"2025-10-24T17:52:59.873885266Z","level":"INFO","msg":"sender: started","stream_id":"exkisdop"}
+{"time":"2025-10-24T17:52:59.873888956Z","level":"INFO","msg":"writer: started","stream_id":"exkisdop"}
+{"time":"2025-10-24T17:53:00.169883984Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T17:53:00.221248518Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T17:54:59.089426974Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.927724567},{"desc":"uploading artifact run-exkisdop-test_confusion_matrix_table","runtime_seconds":0.531069525},{"desc":"uploading media/table/test_confusion_matrix_table_71_0f398ae0be39addfbeed.table.json","runtime_seconds":0.108644877,"progress":"979B/979B"}],"total_operations":3}}
+{"time":"2025-10-24T17:54:59.611663154Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T17:54:59.798164314Z","level":"INFO","msg":"stream: closing","id":"exkisdop"}
+{"time":"2025-10-24T17:54:59.798184084Z","level":"INFO","msg":"handler: closed","stream_id":"exkisdop"}
+{"time":"2025-10-24T17:54:59.798278614Z","level":"INFO","msg":"sender: closed","stream_id":"exkisdop"}
+{"time":"2025-10-24T17:54:59.798292214Z","level":"INFO","msg":"stream: closed","id":"exkisdop"}

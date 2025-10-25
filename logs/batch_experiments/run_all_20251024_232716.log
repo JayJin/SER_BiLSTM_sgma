@@ -1,0 +1,55 @@
+nohup: ignoring input
+================================================================================
+BATCH EXPERIMENT RUNNER
+================================================================================
+Timestamp: 20251024_232716
+Versions: v1.0 v1.1 v1.2 v1.3
+Test Cases: O-01 E-01 R-01
+Log Directory: logs/batch_experiments
+================================================================================
+
+
+================================================================================
+Experiment 1/12: v1.0 - O-01
+================================================================================
+Running: python main.py --test_case O-01 --version v1.0
+Log: logs/batch_experiments/v1.0_O-01_20251024_232716.log
+
+✓ SUCCESS - F1: 0.7730 - Duration: 136s
+
+GPU Memory Status:
+1, 24564
+
+
+================================================================================
+Experiment 2/12: v1.0 - E-01
+================================================================================
+Running: python main.py --test_case E-01 --version v1.0
+Log: logs/batch_experiments/v1.0_E-01_20251024_232716.log
+
+✗ FAILED - Duration: 6s
+See log: logs/batch_experiments/v1.0_E-01_20251024_232716.log
+
+GPU Memory Status:
+1, 24564
+
+
+================================================================================
+Experiment 3/12: v1.0 - R-01
+================================================================================
+Running: python main.py --test_case R-01 --version v1.0
+Log: logs/batch_experiments/v1.0_R-01_20251024_232716.log
+
+✗ FAILED - Duration: 5s
+See log: logs/batch_experiments/v1.0_R-01_20251024_232716.log
+
+GPU Memory Status:
+1, 24564
+
+
+================================================================================
+Experiment 4/12: v1.1 - O-01
+================================================================================
+Running: python main.py --test_case O-01 --version v1.1
+Log: logs/batch_experiments/v1.1_O-01_20251024_232716.log
+

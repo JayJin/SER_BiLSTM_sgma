@@ -1,0 +1,14 @@
+{"time":"2025-10-25T06:26:48.949268815Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T06:26:49.162687384Z","level":"INFO","msg":"stream: created new stream","id":"4op2snlx"}
+{"time":"2025-10-25T06:26:49.162801744Z","level":"INFO","msg":"handler: started","stream_id":"4op2snlx"}
+{"time":"2025-10-25T06:26:49.162938225Z","level":"INFO","msg":"stream: started","id":"4op2snlx"}
+{"time":"2025-10-25T06:26:49.162980785Z","level":"INFO","msg":"writer: started","stream_id":"4op2snlx"}
+{"time":"2025-10-25T06:26:49.163015395Z","level":"INFO","msg":"sender: started","stream_id":"4op2snlx"}
+{"time":"2025-10-25T06:26:49.474656928Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T06:26:49.608809929Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T06:32:25.025419727Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.933973308},{"desc":"uploading artifact run-4op2snlx-test_confusion_matrix_table","runtime_seconds":0.516604804,"subtasks":[{"desc":"test_confusion_matrix_table.table.json","runtime_seconds":0.191818393,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/test_confusion_matrix_table_55_00012876f575765ce61a.table.json","runtime_seconds":0.114895105,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T06:32:25.667537161Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T06:32:25.798851834Z","level":"INFO","msg":"stream: closing","id":"4op2snlx"}
+{"time":"2025-10-25T06:32:25.799180425Z","level":"INFO","msg":"handler: closed","stream_id":"4op2snlx"}
+{"time":"2025-10-25T06:32:25.799692286Z","level":"INFO","msg":"sender: closed","stream_id":"4op2snlx"}
+{"time":"2025-10-25T06:32:25.799731776Z","level":"INFO","msg":"stream: closed","id":"4op2snlx"}

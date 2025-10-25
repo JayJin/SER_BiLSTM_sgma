@@ -1,0 +1,160 @@
+================================================================================
+EXPERIMENT: E-15
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3
+
+Test Configuration:
+  Real: ['emodb', 0.25]
+  Synthetic: ['CE-CH', 0.75]
+  Language: ch
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 200
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+Loading datasets...
+  Train samples: 3358
+  Val samples: 11
+  Test samples: 11
+
+[MEMORY OPTIMIZATION]
+  Dataset size: 3358 samples
+  Batch size: 32 -> 16
+  SHAP interval: 150
+
+Estimated GPU Memory Usage:
+  Model: 12 MB
+  Batch: 2 MB
+  Activations: 0 MB
+  Total: 14 MB (~0.0 GB)
+
+Creating model...
+  Model parameters: 3,369,734
+
+Starting training...
+--------------------------------------------------------------------------------
+[1/200]Epoch - Train loss: 0.9397 | Train f1: 0.6764 | Val loss: 2.9834 | Val f1: 0.1515 | Patience 0/50 | Best Model ★
+[2/200]Epoch - Train loss: 0.5264 | Train f1: 0.8609 | Val loss: 2.2242 | Val f1: 0.3212 | Patience 0/50 | Best Model ★
+[3/200]Epoch - Train loss: 0.3751 | Train f1: 0.9201 | Val loss: 1.7433 | Val f1: 0.4286 | Patience 0/50 | Best Model ★
+[4/200]Epoch - Train loss: 0.3025 | Train f1: 0.9436 | Val loss: 3.4215 | Val f1: 0.3212 | Patience 1/50 | Best Model 
+[5/200]Epoch - Train loss: 0.2581 | Train f1: 0.9580 | Val loss: 3.0546 | Val f1: 0.3333 | Patience 2/50 | Best Model 
+[6/200]Epoch - Train loss: 0.2295 | Train f1: 0.9681 | Val loss: 3.4910 | Val f1: 0.2500 | Patience 3/50 | Best Model 
+[7/200]Epoch - Train loss: 0.2531 | Train f1: 0.9621 | Val loss: 3.5072 | Val f1: 0.3212 | Patience 4/50 | Best Model 
+[8/200]Epoch - Train loss: 0.2076 | Train f1: 0.9744 | Val loss: 3.4429 | Val f1: 0.2121 | Patience 5/50 | Best Model 
+[9/200]Epoch - Train loss: 0.1773 | Train f1: 0.9866 | Val loss: 3.8750 | Val f1: 0.2727 | Patience 6/50 | Best Model 
+[10/200]Epoch - Train loss: 0.1786 | Train f1: 0.9857 | Val loss: 3.7666 | Val f1: 0.2121 | Patience 7/50 | Best Model 
+[11/200]Epoch - Train loss: 0.2075 | Train f1: 0.9780 | Val loss: 2.9991 | Val f1: 0.2500 | Patience 8/50 | Best Model 
+[12/200]Epoch - Train loss: 0.1727 | Train f1: 0.9869 | Val loss: 4.1374 | Val f1: 0.2424 | Patience 9/50 | Best Model 
+[13/200]Epoch - Train loss: 0.1765 | Train f1: 0.9854 | Val loss: 4.3419 | Val f1: 0.2424 | Patience 10/50 | Best Model 
+[14/200]Epoch - Train loss: 0.1850 | Train f1: 0.9857 | Val loss: 3.3626 | Val f1: 0.2803 | Patience 11/50 | Best Model 
+[15/200]Epoch - Train loss: 0.1363 | Train f1: 0.9985 | Val loss: 3.8432 | Val f1: 0.3991 | Patience 12/50 | Best Model 
+[16/200]Epoch - Train loss: 0.1333 | Train f1: 0.9988 | Val loss: 4.0832 | Val f1: 0.2803 | Patience 13/50 | Best Model 
+[17/200]Epoch - Train loss: 0.1330 | Train f1: 0.9991 | Val loss: 3.8862 | Val f1: 0.2803 | Patience 14/50 | Best Model 
+[18/200]Epoch - Train loss: 0.1312 | Train f1: 0.9997 | Val loss: 4.5932 | Val f1: 0.2121 | Patience 15/50 | Best Model 
+[19/200]Epoch - Train loss: 0.1306 | Train f1: 0.9997 | Val loss: 4.7034 | Val f1: 0.2803 | Patience 16/50 | Best Model 
+[20/200]Epoch - Train loss: 0.1302 | Train f1: 1.0000 | Val loss: 4.8277 | Val f1: 0.2803 | Patience 17/50 | Best Model 
+[21/200]Epoch - Train loss: 0.1301 | Train f1: 1.0000 | Val loss: 4.9133 | Val f1: 0.2803 | Patience 18/50 | Best Model 
+[22/200]Epoch - Train loss: 0.1301 | Train f1: 1.0000 | Val loss: 4.9559 | Val f1: 0.2803 | Patience 19/50 | Best Model 
+[23/200]Epoch - Train loss: 0.1301 | Train f1: 1.0000 | Val loss: 5.2030 | Val f1: 0.2803 | Patience 20/50 | Best Model 
+[24/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.2763 | Val f1: 0.2803 | Patience 21/50 | Best Model 
+[25/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.4433 | Val f1: 0.2803 | Patience 22/50 | Best Model 
+[26/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.4666 | Val f1: 0.2803 | Patience 23/50 | Best Model 
+[27/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.5064 | Val f1: 0.2803 | Patience 24/50 | Best Model 
+[28/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.5577 | Val f1: 0.2803 | Patience 25/50 | Best Model 
+[29/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.5106 | Val f1: 0.2803 | Patience 26/50 | Best Model 
+[30/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.7904 | Val f1: 0.2803 | Patience 27/50 | Best Model 
+[31/200]Epoch - Train loss: 0.1300 | Train f1: 1.0000 | Val loss: 5.7184 | Val f1: 0.2803 | Patience 28/50 | Best Model 
+[32/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.7842 | Val f1: 0.2803 | Patience 29/50 | Best Model 
+[33/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.8350 | Val f1: 0.2803 | Patience 30/50 | Best Model 
+[34/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.9184 | Val f1: 0.2803 | Patience 31/50 | Best Model 
+[35/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.8224 | Val f1: 0.2803 | Patience 32/50 | Best Model 
+[36/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.9766 | Val f1: 0.2803 | Patience 33/50 | Best Model 
+[37/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 5.9794 | Val f1: 0.2803 | Patience 34/50 | Best Model 
+[38/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.0057 | Val f1: 0.2803 | Patience 35/50 | Best Model 
+[39/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.0469 | Val f1: 0.2803 | Patience 36/50 | Best Model 
+[40/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.0516 | Val f1: 0.2803 | Patience 37/50 | Best Model 
+[41/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.0787 | Val f1: 0.2803 | Patience 38/50 | Best Model 
+[42/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.1051 | Val f1: 0.2803 | Patience 39/50 | Best Model 
+[43/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.1561 | Val f1: 0.2803 | Patience 40/50 | Best Model 
+[44/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.2107 | Val f1: 0.2803 | Patience 41/50 | Best Model 
+[45/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.2381 | Val f1: 0.2803 | Patience 42/50 | Best Model 
+[46/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3073 | Val f1: 0.2803 | Patience 43/50 | Best Model 
+[47/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3064 | Val f1: 0.2803 | Patience 44/50 | Best Model 
+[48/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3323 | Val f1: 0.2803 | Patience 45/50 | Best Model 
+[49/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3460 | Val f1: 0.2803 | Patience 46/50 | Best Model 
+[50/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3618 | Val f1: 0.2803 | Patience 47/50 | Best Model 
+[51/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.3666 | Val f1: 0.2803 | Patience 48/50 | Best Model 
+[52/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.4653 | Val f1: 0.2803 | Patience 49/50 | Best Model 
+[53/200]Epoch - Train loss: 0.1299 | Train f1: 1.0000 | Val loss: 6.2642 | Val f1: 0.2803 | Patience 50/50 | Best Model 
+
+Early stopping triggered at epoch 53
+Best epoch: 3
+--------------------------------------------------------------------------------
+Training completed!
+
+Evaluating on test set...
+
+================================================================================
+TEST RESULTS
+================================================================================
+
+Test F1 Score (Weighted): 0.3788
+
+Confusion Matrix:
+Predicted ->
+Actual ↓ | disgus | neutra |    sad |  angry |  happy |   fear |
+----------------------------------------------------------------
+ disgust |      0 |      0 |      0 |      0 |      0 |      1 |
+ neutral |      0 |      1 |      0 |      0 |      0 |      1 |
+     sad |      0 |      0 |      1 |      0 |      0 |      2 |
+   angry |      0 |      0 |      0 |      0 |      2 |      1 |
+   happy |      0 |      0 |      0 |      0 |      2 |      0 |
+    fear |      0 |      0 |      0 |      0 |      0 |      0 |
+
+Classification Report:
+              precision    recall  f1-score   support
+
+     disgust     0.0000    0.0000    0.0000         1
+     neutral     1.0000    0.5000    0.6667         2
+         sad     1.0000    0.3333    0.5000         3
+       angry     0.0000    0.0000    0.0000         3
+       happy     0.5000    1.0000    0.6667         2
+        fear     0.0000    0.0000    0.0000         0
+
+    accuracy                         0.3636        11
+   macro avg     0.4167    0.3056    0.3056        11
+weighted avg     0.5455    0.3636    0.3788        11
+
+
+--------------------------------------------------------------------------------
+EXPLAINABILITY VERIFICATION (KL Divergence)
+--------------------------------------------------------------------------------
+Lower KL divergence = Better alignment with target SHAP distribution
+  angry   : 18.7587
+  disgust : 17.2944
+  happy   : 18.7614
+  neutral : 18.6089
+  sad     : 18.7628
+
+  Average KL Divergence: 18.4372
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3/hybrid_explainable_ser_v1.3_E-15_20251025_035753.log

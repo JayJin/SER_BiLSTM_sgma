@@ -1,0 +1,77 @@
+wandb: Currently logged in as: jvidorca (jvidorca-sungkyunkwan-university) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.22.2
+wandb: Run data is saved locally in /workspace/SER_BiLSTM_sgma_crcrm/wandb/run-20251025_152019-jpcxikth
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run hybrid_explainable_ser_v1.3_test_R-01
+wandb: ⭐️ View project at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_Curriculum_Test
+wandb: 🚀 View run at https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_Curriculum_Test/runs/jpcxikth
+================================================================================
+EXPERIMENT: R-01
+================================================================================
+Model: hybrid_explainable_ser
+Version: v1.3_test
+
+Test Configuration:
+  Real: ['ravdess', 0.75]
+  Synthetic: ['CR-EN', 0.25]
+  Language: en
+  Description: N/A
+
+Model Configuration:
+  Input dim: 39
+  Hidden dim: 256
+  LSTM layers: 2
+  Attention heads: 8
+  SHAP alpha: 0.91
+  LSTM dropout: 0.26
+  Attention dropout: 0.12
+  FC dropout: 0.35
+
+Training Configuration:
+  Epochs: 10
+  Batch size: 32
+  Learning rate: 0.00046
+  Lambda dist: 0.93
+  Lambda range: 0.0028
+  SHAP interval: 100
+  Early stopping patience: 50
+================================================================================
+
+
+Loading datasets...
+
+Log saved to: /workspace/SER_BiLSTM_sgma/logs/hybrid_explainable_ser_v1.3_test/hybrid_explainable_ser_v1.3_test_R-01_20251025_152015.log
+wandb: updating run metadata; uploading wandb-metadata.json; uploading requirements.txt
+wandb: 🚀 View run hybrid_explainable_ser_v1.3_test_R-01 at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_Curriculum_Test/runs/jpcxikth
+wandb: ⭐️ View project at: https://wandb.ai/jvidorca-sungkyunkwan-university/SER_BiLSTM_Curriculum_Test
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20251025_152019-jpcxikth/logs
+Using device: cuda
+Loading SHAP values...
+Loading test configuration for R-01...
+
+Starting experiment: R-01
+================================================================================
+[QUICK TEST MODE] Running 10 epochs only
+
+[Data Loading] use_chunked=False, chunk_size=1000
+  [DatasetMixer] Padding/truncating to max_seq_len=500
+    Processed 2/2 feature arrays
+  [DatasetMixer] Concatenating 2 arrays...
+  [DatasetMixer] Final shape: (2001, 500, 39)
+Traceback (most recent call last):
+  File "/workspace/SER_BiLSTM_sgma_crcrm/main.py", line 365, in <module>
+    main(args.test_case, args.version, args.model_variant)
+  File "/workspace/SER_BiLSTM_sgma_crcrm/main.py", line 313, in main
+    test_results = train_and_evaluate(
+  File "/workspace/SER_BiLSTM_sgma_crcrm/main.py", line 111, in train_and_evaluate
+    train_loader, val_loader, test_loader = create_dataloaders(
+  File "/workspace/SER_BiLSTM_sgma_crcrm/data/data_loader.py", line 443, in create_dataloaders
+    val_samples, val_features = mixer.mix_datasets(test_config, 'val',
+  File "/workspace/SER_BiLSTM_sgma_crcrm/data/data_loader.py", line 174, in mix_datasets
+    return self._mix_datasets_standard(test_config, split)
+  File "/workspace/SER_BiLSTM_sgma_crcrm/data/data_loader.py", line 199, in _mix_datasets_standard
+    syn_data_loaded = self.feature_loader.load_dataset_split(
+  File "/workspace/SER_BiLSTM_sgma_crcrm/data/data_loader.py", line 90, in load_dataset_split
+    raise FileNotFoundError(
+FileNotFoundError: Feature files not found: /workspace/feature_exports/mfcc39new-global/synthetic/CR-EN/val/feature_CR-EN-val-full.json or /workspace/feature_exports/mfcc39new-global/synthetic/CR-EN/val/feature_CR-EN-val-full.npy

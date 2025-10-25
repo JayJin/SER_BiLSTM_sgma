@@ -1,0 +1,14 @@
+{"time":"2025-10-24T18:42:00.213225742Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T18:42:00.425881751Z","level":"INFO","msg":"stream: created new stream","id":"wfn1l82p"}
+{"time":"2025-10-24T18:42:00.425958411Z","level":"INFO","msg":"handler: started","stream_id":"wfn1l82p"}
+{"time":"2025-10-24T18:42:00.426078451Z","level":"INFO","msg":"stream: started","id":"wfn1l82p"}
+{"time":"2025-10-24T18:42:00.426112301Z","level":"INFO","msg":"writer: started","stream_id":"wfn1l82p"}
+{"time":"2025-10-24T18:42:00.426136461Z","level":"INFO","msg":"sender: started","stream_id":"wfn1l82p"}
+{"time":"2025-10-24T18:42:00.698946784Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T18:42:00.767866873Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T18:43:43.721971184Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.914421135},{"desc":"uploading artifact run-wfn1l82p-test_confusion_matrix_table","runtime_seconds":0.534076356},{"desc":"uploading media/table/test_confusion_matrix_table_82_425b923d6afaa8d163a2.table.json","runtime_seconds":0.103224098,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T18:43:44.165861533Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T18:43:44.326605832Z","level":"INFO","msg":"stream: closing","id":"wfn1l82p"}
+{"time":"2025-10-24T18:43:44.326632332Z","level":"INFO","msg":"handler: closed","stream_id":"wfn1l82p"}
+{"time":"2025-10-24T18:43:44.326745343Z","level":"INFO","msg":"sender: closed","stream_id":"wfn1l82p"}
+{"time":"2025-10-24T18:43:44.326771793Z","level":"INFO","msg":"stream: closed","id":"wfn1l82p"}

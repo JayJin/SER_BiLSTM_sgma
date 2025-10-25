@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:03:51.670657976Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:03:51.88173505Z","level":"INFO","msg":"stream: created new stream","id":"v92ps4dv"}
+{"time":"2025-10-25T01:03:51.88182352Z","level":"INFO","msg":"handler: started","stream_id":"v92ps4dv"}
+{"time":"2025-10-25T01:03:51.88194228Z","level":"INFO","msg":"stream: started","id":"v92ps4dv"}
+{"time":"2025-10-25T01:03:51.88196483Z","level":"INFO","msg":"writer: started","stream_id":"v92ps4dv"}
+{"time":"2025-10-25T01:03:51.88196351Z","level":"INFO","msg":"sender: started","stream_id":"v92ps4dv"}
+{"time":"2025-10-25T01:03:52.153051749Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:03:52.204209646Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T01:06:02.127717699Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.994130858},{"desc":"uploading artifact run-v92ps4dv-test_confusion_matrix_table","runtime_seconds":0.523448753},{"desc":"uploading media/table/test_confusion_matrix_table_69_2a42b47ff8b0dbe9547f.table.json","runtime_seconds":0.092765348,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:06:02.66153213Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:06:02.806855896Z","level":"INFO","msg":"stream: closing","id":"v92ps4dv"}
+{"time":"2025-10-25T01:06:02.806873896Z","level":"INFO","msg":"handler: closed","stream_id":"v92ps4dv"}
+{"time":"2025-10-25T01:06:02.806947856Z","level":"INFO","msg":"sender: closed","stream_id":"v92ps4dv"}
+{"time":"2025-10-25T01:06:02.806958376Z","level":"INFO","msg":"stream: closed","id":"v92ps4dv"}

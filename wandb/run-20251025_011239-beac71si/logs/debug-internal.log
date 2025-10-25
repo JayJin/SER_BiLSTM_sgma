@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:12:40.000933287Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:12:40.211859351Z","level":"INFO","msg":"stream: created new stream","id":"beac71si"}
+{"time":"2025-10-25T01:12:40.211935441Z","level":"INFO","msg":"handler: started","stream_id":"beac71si"}
+{"time":"2025-10-25T01:12:40.212093241Z","level":"INFO","msg":"stream: started","id":"beac71si"}
+{"time":"2025-10-25T01:12:40.212113231Z","level":"INFO","msg":"writer: started","stream_id":"beac71si"}
+{"time":"2025-10-25T01:12:40.212122301Z","level":"INFO","msg":"sender: started","stream_id":"beac71si"}
+{"time":"2025-10-25T01:12:40.467887829Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:12:40.547883997Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T01:14:39.056311864Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.848619361},{"desc":"uploading artifact run-beac71si-test_confusion_matrix_table","runtime_seconds":0.486383906},{"desc":"uploading media/table/test_confusion_matrix_table_78_55ce223b5f32b0db38a4.table.json","runtime_seconds":0.08123535,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:14:39.477086562Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:14:39.609973599Z","level":"INFO","msg":"stream: closing","id":"beac71si"}
+{"time":"2025-10-25T01:14:39.609992559Z","level":"INFO","msg":"handler: closed","stream_id":"beac71si"}
+{"time":"2025-10-25T01:14:39.610092539Z","level":"INFO","msg":"sender: closed","stream_id":"beac71si"}
+{"time":"2025-10-25T01:14:39.610103449Z","level":"INFO","msg":"stream: closed","id":"beac71si"}

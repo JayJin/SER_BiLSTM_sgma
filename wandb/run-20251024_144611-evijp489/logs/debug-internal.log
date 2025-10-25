@@ -1,0 +1,14 @@
+{"time":"2025-10-24T14:46:12.168310865Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:46:12.37955438Z","level":"INFO","msg":"stream: created new stream","id":"evijp489"}
+{"time":"2025-10-24T14:46:12.37970218Z","level":"INFO","msg":"handler: started","stream_id":"evijp489"}
+{"time":"2025-10-24T14:46:12.37991725Z","level":"INFO","msg":"stream: started","id":"evijp489"}
+{"time":"2025-10-24T14:46:12.37994057Z","level":"INFO","msg":"writer: started","stream_id":"evijp489"}
+{"time":"2025-10-24T14:46:12.37995764Z","level":"INFO","msg":"sender: started","stream_id":"evijp489"}
+{"time":"2025-10-24T14:46:12.663318805Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T14:46:12.679104891Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T14:48:41.980639211Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.878534896},{"desc":"uploading artifact run-evijp489-confusion_matrix_table","runtime_seconds":0.516779239},{"desc":"uploading media/table/confusion_matrix_table_62_d2695361eaa642ee5274.table.json","runtime_seconds":0.09972489,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T14:48:42.380222503Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:48:42.501497532Z","level":"INFO","msg":"stream: closing","id":"evijp489"}
+{"time":"2025-10-24T14:48:42.501513552Z","level":"INFO","msg":"handler: closed","stream_id":"evijp489"}
+{"time":"2025-10-24T14:48:42.501592592Z","level":"INFO","msg":"sender: closed","stream_id":"evijp489"}
+{"time":"2025-10-24T14:48:42.501605132Z","level":"INFO","msg":"stream: closed","id":"evijp489"}

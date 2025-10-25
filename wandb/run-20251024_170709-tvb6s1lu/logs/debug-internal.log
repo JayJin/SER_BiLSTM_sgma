@@ -1,0 +1,14 @@
+{"time":"2025-10-24T17:07:09.480707921Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T17:07:09.67914Z","level":"INFO","msg":"stream: created new stream","id":"tvb6s1lu"}
+{"time":"2025-10-24T17:07:09.67920362Z","level":"INFO","msg":"handler: started","stream_id":"tvb6s1lu"}
+{"time":"2025-10-24T17:07:09.67929066Z","level":"INFO","msg":"stream: started","id":"tvb6s1lu"}
+{"time":"2025-10-24T17:07:09.67931002Z","level":"INFO","msg":"writer: started","stream_id":"tvb6s1lu"}
+{"time":"2025-10-24T17:07:09.67931247Z","level":"INFO","msg":"sender: started","stream_id":"tvb6s1lu"}
+{"time":"2025-10-24T17:07:09.966588907Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T17:07:09.975532347Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T17:09:15.211929644Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.950018105},{"desc":"uploading artifact run-tvb6s1lu-confusion_matrix_table","runtime_seconds":0.519016721},{"desc":"uploading media/table/confusion_matrix_table_61_427e5f0b24ed8a9de69d.table.json","runtime_seconds":0.097204398,"progress":"980B/980B"}],"total_operations":3}}
+{"time":"2025-10-24T17:09:15.813640677Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T17:09:15.966839786Z","level":"INFO","msg":"stream: closing","id":"tvb6s1lu"}
+{"time":"2025-10-24T17:09:15.966867136Z","level":"INFO","msg":"handler: closed","stream_id":"tvb6s1lu"}
+{"time":"2025-10-24T17:09:15.966973576Z","level":"INFO","msg":"sender: closed","stream_id":"tvb6s1lu"}
+{"time":"2025-10-24T17:09:15.967006156Z","level":"INFO","msg":"stream: closed","id":"tvb6s1lu"}

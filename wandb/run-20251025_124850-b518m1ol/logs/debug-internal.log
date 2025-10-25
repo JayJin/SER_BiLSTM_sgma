@@ -1,0 +1,14 @@
+{"time":"2025-10-25T12:48:50.787766832Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T12:48:50.993723806Z","level":"INFO","msg":"stream: created new stream","id":"b518m1ol"}
+{"time":"2025-10-25T12:48:50.993806796Z","level":"INFO","msg":"handler: started","stream_id":"b518m1ol"}
+{"time":"2025-10-25T12:48:50.993914537Z","level":"INFO","msg":"stream: started","id":"b518m1ol"}
+{"time":"2025-10-25T12:48:50.993956437Z","level":"INFO","msg":"sender: started","stream_id":"b518m1ol"}
+{"time":"2025-10-25T12:48:50.993960447Z","level":"INFO","msg":"writer: started","stream_id":"b518m1ol"}
+{"time":"2025-10-25T12:48:51.249281804Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T12:48:51.312476571Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T12:50:48.782827402Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.913588989},{"desc":"uploading artifact run-b518m1ol-test_confusion_matrix_table","runtime_seconds":0.539683106},{"desc":"uploading media/table/test_confusion_matrix_table_78_55ce223b5f32b0db38a4.table.json","runtime_seconds":0.135994499,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T12:50:49.219977102Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T12:50:49.366663048Z","level":"INFO","msg":"stream: closing","id":"b518m1ol"}
+{"time":"2025-10-25T12:50:49.366689378Z","level":"INFO","msg":"handler: closed","stream_id":"b518m1ol"}
+{"time":"2025-10-25T12:50:49.366804669Z","level":"INFO","msg":"sender: closed","stream_id":"b518m1ol"}
+{"time":"2025-10-25T12:50:49.366820479Z","level":"INFO","msg":"stream: closed","id":"b518m1ol"}

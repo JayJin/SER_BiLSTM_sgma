@@ -1,0 +1,14 @@
+{"time":"2025-10-25T02:54:40.844505474Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T02:54:41.058543499Z","level":"INFO","msg":"stream: created new stream","id":"ytn3m4qb"}
+{"time":"2025-10-25T02:54:41.05864662Z","level":"INFO","msg":"handler: started","stream_id":"ytn3m4qb"}
+{"time":"2025-10-25T02:54:41.05876417Z","level":"INFO","msg":"stream: started","id":"ytn3m4qb"}
+{"time":"2025-10-25T02:54:41.0588181Z","level":"INFO","msg":"writer: started","stream_id":"ytn3m4qb"}
+{"time":"2025-10-25T02:54:41.0588358Z","level":"INFO","msg":"sender: started","stream_id":"ytn3m4qb"}
+{"time":"2025-10-25T02:54:41.348165984Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T02:54:41.479019952Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":1}
+{"time":"2025-10-25T03:07:11.819805033Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.949336816},{"desc":"uploading artifact run-ytn3m4qb-test_confusion_matrix_table","runtime_seconds":0.54555775},{"desc":"uploading media/table/test_confusion_matrix_table_52_b908449bc642cd31f0bc.table.json","runtime_seconds":0.121770597,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T03:07:12.330176643Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T03:07:12.442624331Z","level":"INFO","msg":"stream: closing","id":"ytn3m4qb"}
+{"time":"2025-10-25T03:07:12.442650681Z","level":"INFO","msg":"handler: closed","stream_id":"ytn3m4qb"}
+{"time":"2025-10-25T03:07:12.442758972Z","level":"INFO","msg":"sender: closed","stream_id":"ytn3m4qb"}
+{"time":"2025-10-25T03:07:12.442784392Z","level":"INFO","msg":"stream: closed","id":"ytn3m4qb"}

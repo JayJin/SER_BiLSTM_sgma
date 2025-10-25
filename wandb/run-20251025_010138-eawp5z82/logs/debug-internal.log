@@ -1,0 +1,14 @@
+{"time":"2025-10-25T01:01:38.99713255Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-25T01:01:39.209168595Z","level":"INFO","msg":"stream: created new stream","id":"eawp5z82"}
+{"time":"2025-10-25T01:01:39.209307076Z","level":"INFO","msg":"handler: started","stream_id":"eawp5z82"}
+{"time":"2025-10-25T01:01:39.209504776Z","level":"INFO","msg":"stream: started","id":"eawp5z82"}
+{"time":"2025-10-25T01:01:39.209565876Z","level":"INFO","msg":"writer: started","stream_id":"eawp5z82"}
+{"time":"2025-10-25T01:01:39.209578306Z","level":"INFO","msg":"sender: started","stream_id":"eawp5z82"}
+{"time":"2025-10-25T01:01:39.479949424Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-25T01:01:39.615856923Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":11}
+{"time":"2025-10-25T01:03:46.524638689Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.907367404},{"desc":"uploading artifact run-eawp5z82-test_confusion_matrix_table","runtime_seconds":0.496134453,"subtasks":[{"desc":"test_confusion_matrix_table.table.json","runtime_seconds":0.120686578,"progress":"1.4KB/1.4KB"}]},{"desc":"uploading media/table/test_confusion_matrix_table_71_2a42b47ff8b0dbe9547f.table.json","runtime_seconds":0.090040496,"progress":"974B/974B"}],"total_operations":3}}
+{"time":"2025-10-25T01:03:47.115515252Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-25T01:03:47.231989427Z","level":"INFO","msg":"stream: closing","id":"eawp5z82"}
+{"time":"2025-10-25T01:03:47.232014827Z","level":"INFO","msg":"handler: closed","stream_id":"eawp5z82"}
+{"time":"2025-10-25T01:03:47.232134227Z","level":"INFO","msg":"sender: closed","stream_id":"eawp5z82"}
+{"time":"2025-10-25T01:03:47.232166967Z","level":"INFO","msg":"stream: closed","id":"eawp5z82"}

@@ -1,0 +1,14 @@
+{"time":"2025-10-24T14:40:24.075290368Z","level":"INFO","msg":"stream: starting","core version":"0.22.2"}
+{"time":"2025-10-24T14:40:24.30171409Z","level":"INFO","msg":"stream: created new stream","id":"dp58g4jq"}
+{"time":"2025-10-24T14:40:24.30178137Z","level":"INFO","msg":"handler: started","stream_id":"dp58g4jq"}
+{"time":"2025-10-24T14:40:24.30197177Z","level":"INFO","msg":"stream: started","id":"dp58g4jq"}
+{"time":"2025-10-24T14:40:24.30199654Z","level":"INFO","msg":"writer: started","stream_id":"dp58g4jq"}
+{"time":"2025-10-24T14:40:24.30201001Z","level":"INFO","msg":"sender: started","stream_id":"dp58g4jq"}
+{"time":"2025-10-24T14:40:24.574528821Z","level":"INFO","msg":"flowcontrol: backed up, offloading to disk","recordNumber":38}
+{"time":"2025-10-24T14:40:24.616264637Z","level":"INFO","msg":"flowcontrol: unblocked","totalOffloaded":4}
+{"time":"2025-10-24T14:44:11.66281404Z","level":"INFO","msg":"handler: operation stats","stats":{"operations":[{"desc":"updating run metadata","runtime_seconds":0.947807405},{"desc":"uploading artifact run-dp58g4jq-confusion_matrix_table","runtime_seconds":0.504665735},{"desc":"uploading media/table/confusion_matrix_table_201_006aee304b773cf6d486.table.json","runtime_seconds":0.09685924,"progress":"977B/977B"}],"total_operations":3}}
+{"time":"2025-10-24T14:44:12.163440892Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2025-10-24T14:44:12.313987223Z","level":"INFO","msg":"stream: closing","id":"dp58g4jq"}
+{"time":"2025-10-24T14:44:12.314010613Z","level":"INFO","msg":"handler: closed","stream_id":"dp58g4jq"}
+{"time":"2025-10-24T14:44:12.314196023Z","level":"INFO","msg":"sender: closed","stream_id":"dp58g4jq"}
+{"time":"2025-10-24T14:44:12.314221573Z","level":"INFO","msg":"stream: closed","id":"dp58g4jq"}
